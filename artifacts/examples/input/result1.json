@@ -1,0 +1,4486 @@
+{
+ "name": "IT-Pro Manager 2025",
+ "type": "private_group",
+ "id": 5028108672,
+ "messages": [
+  {
+   "id": 52712,
+   "type": "service",
+   "date": "2025-10-29T18:12:39",
+   "date_unixtime": "1761750759",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "create_group",
+   "title": "IT-Pro Manager 2025",
+   "members": [
+    "Владимир Инженер Берёза"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52713,
+   "type": "service",
+   "date": "2025-10-29T18:12:40",
+   "date_unixtime": "1761750760",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "edit_group_photo",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 33299,
+   "width": 640,
+   "height": 640,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52714,
+   "type": "service",
+   "date": "2025-10-29T18:14:05",
+   "date_unixtime": "1761750845",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "invite_members",
+   "members": [
+    "Алина"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52715,
+   "type": "service",
+   "date": "2025-10-29T18:15:19",
+   "date_unixtime": "1761750919",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "invite_members",
+   "members": [
+    "Сергей"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52716,
+   "type": "service",
+   "date": "2025-10-29T18:15:33",
+   "date_unixtime": "1761750933",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "invite_members",
+   "members": [
+    "Dan Ibr"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52717,
+   "type": "service",
+   "date": "2025-10-29T18:15:51",
+   "date_unixtime": "1761750951",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "invite_members",
+   "members": [
+    "Arseniy"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52718,
+   "type": "message",
+   "date": "2025-10-29T18:16:53",
+   "date_unixtime": "1761751013",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ну что, вроде всех собрал)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну что, вроде всех собрал)"
+    }
+   ]
+  },
+  {
+   "id": 52721,
+   "type": "message",
+   "date": "2025-10-29T19:40:29",
+   "date_unixtime": "1761756029",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    "Суммарно подытожим наши текущие задачи?\n1) ",
+    {
+     "type": "strikethrough",
+     "text": "Собрать команду"
+    },
+    "\n2) Выбрать проект (?)"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Суммарно подытожим наши текущие задачи?\n1) "
+    },
+    {
+     "type": "strikethrough",
+     "text": "Собрать команду"
+    },
+    {
+     "type": "plain",
+     "text": "\n2) Выбрать проект (?)"
+    }
+   ]
+  },
+  {
+   "id": 52722,
+   "type": "message",
+   "date": "2025-10-29T19:42:31",
+   "date_unixtime": "1761756151",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Все же он просит 3-4",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Все же он просит 3-4"
+    }
+   ]
+  },
+  {
+   "id": 52723,
+   "type": "message",
+   "date": "2025-10-29T19:44:32",
+   "date_unixtime": "1761756272",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52722,
+   "text": "он пропустил мой вопрос))) Ребята советуют с прошлого года делать в пятером. И в форму уже забил команду)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "он пропустил мой вопрос))) Ребята советуют с прошлого года делать в пятером. И в форму уже забил команду)"
+    }
+   ]
+  },
+  {
+   "id": 52725,
+   "type": "message",
+   "date": "2025-10-29T19:45:31",
+   "date_unixtime": "1761756331",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Да я то не против, только за",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да я то не против, только за"
+    }
+   ]
+  },
+  {
+   "id": 52726,
+   "type": "message",
+   "date": "2025-10-29T19:46:16",
+   "date_unixtime": "1761756376",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Кто понял, что конкретно делать по выбору проекта? Типа накидать идей и придумать свой проект для дальнейшего выполнения ДЗ?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто понял, что конкретно делать по выбору проекта? Типа накидать идей и придумать свой проект для дальнейшего выполнения ДЗ?"
+    }
+   ]
+  },
+  {
+   "id": 52727,
+   "type": "message",
+   "date": "2025-10-29T19:47:13",
+   "date_unixtime": "1761756433",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": [
+    "Мне бы всегда хотелось иметь столярную мастерскую ",
+    {
+     "type": "custom_emoji",
+     "text": "🙈",
+     "document_id": "video_files/sticker.webm"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мне бы всегда хотелось иметь столярную мастерскую "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🙈",
+     "document_id": "video_files/sticker.webm"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 52728,
+   "type": "message",
+   "date": "2025-10-29T19:48:10",
+   "date_unixtime": "1761756490",
+   "edited": "2025-10-29T19:48:19",
+   "edited_unixtime": "1761756499",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52727,
+   "text": "А я всегда хотел ЧПУ станок))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А я всегда хотел ЧПУ станок))"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-10-29T19:48:19"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52729,
+   "type": "message",
+   "date": "2025-10-29T19:48:13",
+   "date_unixtime": "1761756493",
+   "edited": "2025-10-29T19:48:39",
+   "edited_unixtime": "1761756519",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Кстати, а почему Арсения и Сергея нет в чатах ДПО?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кстати, а почему Арсения и Сергея нет в чатах ДПО?"
+    }
+   ]
+  },
+  {
+   "id": 52730,
+   "type": "message",
+   "date": "2025-10-29T19:48:51",
+   "date_unixtime": "1761756531",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "ХЗ, может пропустили.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ХЗ, может пропустили."
+    }
+   ]
+  },
+  {
+   "id": 52731,
+   "type": "message",
+   "date": "2025-10-29T19:51:13",
+   "date_unixtime": "1761756673",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@i_egik"
+    },
+    " , ",
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    " вас что не добавили в чаты ДПО?"
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@i_egik"
+    },
+    {
+     "type": "plain",
+     "text": " , "
+    },
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": " вас что не добавили в чаты ДПО?"
+    }
+   ]
+  },
+  {
+   "id": 52732,
+   "type": "message",
+   "date": "2025-10-29T19:51:44",
+   "date_unixtime": "1761756704",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "reply_to_message_id": 52731,
+   "text": "Вроде добавили.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вроде добавили."
+    }
+   ]
+  },
+  {
+   "id": 52733,
+   "type": "message",
+   "date": "2025-10-29T19:52:22",
+   "date_unixtime": "1761756742",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "reply_to_message_id": 52731,
+   "text": "Я есть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я есть"
+    }
+   ]
+  },
+  {
+   "id": 52735,
+   "type": "message",
+   "date": "2025-10-29T19:52:30",
+   "date_unixtime": "1761756750",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 52728,
+   "text": "Недавно надо было фанеру купить по размеру, думал, в городе закажу с доставкой, поискал несколько дней, даже до места съездил, в  итоге обломали и купил с озона подходящие варианты. Я к тому что, к примеру, можно было бы сделать проект мастерской резки материала под размер",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Недавно надо было фанеру купить по размеру, думал, в городе закажу с доставкой, поискал несколько дней, даже до места съездил, в  итоге обломали и купил с озона подходящие варианты. Я к тому что, к примеру, можно было бы сделать проект мастерской резки материала под размер"
+    }
+   ]
+  },
+  {
+   "id": 52737,
+   "type": "message",
+   "date": "2025-10-29T19:53:16",
+   "date_unixtime": "1761756796",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52735,
+   "text": "Если IT проект связан чисто с продажей услуг или продукта, то по мне одна фигня)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если IT проект связан чисто с продажей услуг или продукта, то по мне одна фигня)"
+    }
+   ]
+  },
+  {
+   "id": 52738,
+   "type": "message",
+   "date": "2025-10-29T19:53:18",
+   "date_unixtime": "1761756798",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "reply_to_message_id": 52731,
+   "text": "Управление IT проектами имеешь ввиду ?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Управление IT проектами имеешь ввиду ?"
+    }
+   ]
+  },
+  {
+   "id": 52739,
+   "type": "message",
+   "date": "2025-10-29T19:53:27",
+   "date_unixtime": "1761756807",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52738,
+   "text": "Ну да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну да"
+    }
+   ]
+  },
+  {
+   "id": 52741,
+   "type": "message",
+   "date": "2025-10-29T19:53:43",
+   "date_unixtime": "1761756823",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52733,
+   "text": "Я так понял ты теперь в другой команде?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я так понял ты теперь в другой команде?"
+    }
+   ]
+  },
+  {
+   "id": 52743,
+   "type": "message",
+   "date": "2025-10-29T19:55:12",
+   "date_unixtime": "1761756912",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 52737,
+   "text": "Я вообще правильно понимаю, что создание сайта и инфраструктуры для всяких продуктовых историй-это ИТ проект?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я вообще правильно понимаю, что создание сайта и инфраструктуры для всяких продуктовых историй-это ИТ проект?"
+    }
+   ]
+  },
+  {
+   "id": 52745,
+   "type": "message",
+   "date": "2025-10-29T19:56:33",
+   "date_unixtime": "1761756993",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52743,
+   "text": "ИТ намного шире история, вот у моих коллег из ИТ сложные продукты, и к сайтам никак не относятся вообще.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ИТ намного шире история, вот у моих коллег из ИТ сложные продукты, и к сайтам никак не относятся вообще."
+    }
+   ]
+  },
+  {
+   "id": 52746,
+   "type": "message",
+   "date": "2025-10-29T19:56:37",
+   "date_unixtime": "1761756997",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52743,
+   "text": "А так да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А так да"
+    }
+   ]
+  },
+  {
+   "id": 52747,
+   "type": "message",
+   "date": "2025-10-29T19:57:01",
+   "date_unixtime": "1761757021",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ну короче, накидывайте идеи, а я на прогулку)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну короче, накидывайте идеи, а я на прогулку)"
+    }
+   ]
+  },
+  {
+   "id": 52748,
+   "type": "message",
+   "date": "2025-10-29T19:57:49",
+   "date_unixtime": "1761757069",
+   "edited": "2025-10-29T19:58:10",
+   "edited_unixtime": "1761757090",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 52745,
+   "text": "Ну, это да, но, к примеру , озоны и вб, по сути, логистичечкие компании, но сказать, что это не ИТ проект тоже нельзя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну, это да, но, к примеру , озоны и вб, по сути, логистичечкие компании, но сказать, что это не ИТ проект тоже нельзя"
+    }
+   ]
+  },
+  {
+   "id": 52771,
+   "type": "message",
+   "date": "2025-10-29T21:50:53",
+   "date_unixtime": "1761763853",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "reply_to_message_id": 52741,
+   "text": "Да я думаю с вами остаться, щас с другими ребятами решу просто этот момент 😁",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да я думаю с вами остаться, щас с другими ребятами решу просто этот момент 😁"
+    }
+   ]
+  },
+  {
+   "id": 52772,
+   "type": "message",
+   "date": "2025-10-29T22:03:04",
+   "date_unixtime": "1761764584",
+   "edited": "2025-10-29T22:03:25",
+   "edited_unixtime": "1761764605",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52771,
+   "text": "Как скажешь, чем больше человек, тем больше идей и меньше заданий)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как скажешь, чем больше человек, тем больше идей и меньше заданий)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-10-29T22:03:25"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52885,
+   "type": "message",
+   "date": "2025-10-31T01:48:13",
+   "date_unixtime": "1761864493",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "Я правильно понимаю, что мы придумываем какой сайт придумать?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я правильно понимаю, что мы придумываем какой сайт придумать?)"
+    }
+   ]
+  },
+  {
+   "id": 52886,
+   "type": "message",
+   "date": "2025-10-31T08:22:33",
+   "date_unixtime": "1761888153",
+   "edited": "2025-11-01T09:50:40",
+   "edited_unixtime": "1761979840",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52885,
+   "text": "Любой ИТ проэкт/продукт. Нам надо чтобы каждый придумал несколько вариантов. Сделаем типа рееестра \"Банк идей\", а после нам нужно будет обсудить эти идеи и выбрать на созвоне под запись. Вот такое типа первое задание. Я предлагаю пока только идеи накидывать, а как дадуд задание и опишут критерии, тогда и будет понятно что с ними делать.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Любой ИТ проэкт/продукт. Нам надо чтобы каждый придумал несколько вариантов. Сделаем типа рееестра \"Банк идей\", а после нам нужно будет обсудить эти идеи и выбрать на созвоне под запись. Вот такое типа первое задание. Я предлагаю пока только идеи накидывать, а как дадуд задание и опишут критерии, тогда и будет понятно что с ними делать."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-11-01T09:50:40"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52887,
+   "type": "message",
+   "date": "2025-10-31T08:24:02",
+   "date_unixtime": "1761888242",
+   "edited": "2025-10-31T08:31:25",
+   "edited_unixtime": "1761888685",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Короче я создам документ \"Банк идей\", и сможем пока туда писать. Или кидайте сюда, а я буду добавлять.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Короче я создам документ \"Банк идей\", и сможем пока туда писать. Или кидайте сюда, а я буду добавлять."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-10-31T08:31:25"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52888,
+   "type": "message",
+   "date": "2025-10-31T08:24:57",
+   "date_unixtime": "1761888297",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "И нам наверное нужно запланировать один созвон для знакомства минут на 30. Что думаете?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "И нам наверное нужно запланировать один созвон для знакомства минут на 30. Что думаете?"
+    }
+   ]
+  },
+  {
+   "id": 52917,
+   "type": "message",
+   "date": "2025-10-31T10:14:45",
+   "date_unixtime": "1761894885",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/1gjv3tVVDYOeXPqOjohb5OzRcPsrZxfxY/edit?usp=sharing&ouid=107856226669522395809&rtpof=true&sd=true"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/1gjv3tVVDYOeXPqOjohb5OzRcPsrZxfxY/edit?usp=sharing&ouid=107856226669522395809&rtpof=true&sd=true"
+    }
+   ]
+  },
+  {
+   "id": 52918,
+   "type": "message",
+   "date": "2025-10-31T10:15:05",
+   "date_unixtime": "1761894905",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52917,
+   "text": "Таблица идей создана, закидывайте идеи!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Таблица идей создана, закидывайте идеи!"
+    }
+   ]
+  },
+  {
+   "id": 52987,
+   "type": "message",
+   "date": "2025-11-01T09:52:01",
+   "date_unixtime": "1761979921",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "reply_to_message_id": 52917,
+   "text": "А можно доступ на редактирование? 😁",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А можно доступ на редактирование? 😁"
+    }
+   ]
+  },
+  {
+   "id": 52988,
+   "type": "message",
+   "date": "2025-11-01T10:58:12",
+   "date_unixtime": "1761983892",
+   "edited": "2025-11-01T11:00:25",
+   "edited_unixtime": "1761984025",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52987,
+   "text": "Открыл доступ для редактирования всем по ссылке.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Открыл доступ для редактирования всем по ссылке."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-11-01T11:00:25"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53003,
+   "type": "message",
+   "date": "2025-11-01T12:46:32",
+   "date_unixtime": "1761990392",
+   "edited": "2025-11-01T12:54:49",
+   "edited_unixtime": "1761990889",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "Вкинул парочку. Довольно сложно придумывать что-то, о чем не имеешь представления 😅",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вкинул парочку. Довольно сложно придумывать что-то, о чем не имеешь представления 😅"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-01T12:54:49"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53128,
+   "type": "message",
+   "date": "2025-11-05T16:56:20",
+   "date_unixtime": "1762350980",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ребята, кто сегодня будет онлайн на семинаре? Если что-то важное будут говорить отпишитесь в чат. Я сегодня офлайн.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ребята, кто сегодня будет онлайн на семинаре? Если что-то важное будут говорить отпишитесь в чат. Я сегодня офлайн."
+    }
+   ]
+  },
+  {
+   "id": 53129,
+   "type": "message",
+   "date": "2025-11-05T16:56:36",
+   "date_unixtime": "1762350996",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Окей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Окей"
+    }
+   ]
+  },
+  {
+   "id": 53130,
+   "type": "message",
+   "date": "2025-11-05T16:56:42",
+   "date_unixtime": "1762351002",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "вроде отменили ж?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "вроде отменили ж?"
+    }
+   ]
+  },
+  {
+   "id": 53131,
+   "type": "message",
+   "date": "2025-11-05T16:56:48",
+   "date_unixtime": "1762351008",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "reply_to_message_id": 53130,
+   "text": "?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "?"
+    }
+   ]
+  },
+  {
+   "id": 53132,
+   "type": "message",
+   "date": "2025-11-05T16:57:31",
+   "date_unixtime": "1762351051",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "forwarded_from": "Alexandra Medvedeva",
+   "text": "Уважаемые студенты! \n\nСегодняшняя лекция по НИР с Павлом Рябовым о том, как написать первую научную статью, переносится на 10:00 субботы, 8 ноября. Лекция пройдет в онлайн-формате. \n\nКомпенсация лекции Константина Когоса о логике исследования и реперных точках НИР, отмененная в прошлую субботу, состоится в субботу 15 ноября в 11:40. Лекция также пройдет в онлайн-формате. \n\nИзменения появятся в вашем расписании на ЛМС в течение дня.\n\nПриносим извинения за неудобства, вызванные переносом лекций!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уважаемые студенты! \n\nСегодняшняя лекция по НИР с Павлом Рябовым о том, как написать первую научную статью, переносится на 10:00 субботы, 8 ноября. Лекция пройдет в онлайн-формате. \n\nКомпенсация лекции Константина Когоса о логике исследования и реперных точках НИР, отмененная в прошлую субботу, состоится в субботу 15 ноября в 11:40. Лекция также пройдет в онлайн-формате. \n\nИзменения появятся в вашем расписании на ЛМС в течение дня.\n\nПриносим извинения за неудобства, вызванные переносом лекций!"
+    }
+   ]
+  },
+  {
+   "id": 53134,
+   "type": "message",
+   "date": "2025-11-05T16:58:29",
+   "date_unixtime": "1762351109",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Это нир)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Это нир)"
+    }
+   ]
+  },
+  {
+   "id": 53135,
+   "type": "message",
+   "date": "2025-11-05T16:58:36",
+   "date_unixtime": "1762351116",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "А мы про дпо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А мы про дпо"
+    }
+   ]
+  },
+  {
+   "id": 53136,
+   "type": "message",
+   "date": "2025-11-05T16:59:40",
+   "date_unixtime": "1762351180",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "А, а ссыль можно пожалуйста.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А, а ссыль можно пожалуйста."
+    }
+   ]
+  },
+  {
+   "id": 53137,
+   "type": "message",
+   "date": "2025-11-05T16:59:41",
+   "date_unixtime": "1762351181",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 53130,
+   "text": "А ты точно записан на дпо управление ит проектами?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А ты точно записан на дпо управление ит проектами?"
+    }
+   ]
+  },
+  {
+   "id": 53138,
+   "type": "message",
+   "date": "2025-11-05T17:00:01",
+   "date_unixtime": "1762351201",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://ivaedu.mephi.ru/v2/iva/conference/7d42951a-3717-46b1-aed4-d17152a3209d?conferenceSessionId=7d42951a-3717-46b1-aed4-d17152a3209d"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://ivaedu.mephi.ru/v2/iva/conference/7d42951a-3717-46b1-aed4-d17152a3209d?conferenceSessionId=7d42951a-3717-46b1-aed4-d17152a3209d"
+    }
+   ]
+  },
+  {
+   "id": 53139,
+   "type": "message",
+   "date": "2025-11-05T17:00:53",
+   "date_unixtime": "1762351253",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "reply_to_message_id": 53137,
+   "text": "не знаю) Вроде да 😅",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не знаю) Вроде да 😅"
+    }
+   ]
+  },
+  {
+   "id": 53140,
+   "type": "message",
+   "date": "2025-11-05T17:01:19",
+   "date_unixtime": "1762351279",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@digital_mephi_bot"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@digital_mephi_bot"
+    }
+   ]
+  },
+  {
+   "id": 53141,
+   "type": "message",
+   "date": "2025-11-05T17:01:33",
+   "date_unixtime": "1762351293",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Уточни у бота. Почему то ты не состоишь в группах",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уточни у бота. Почему то ты не состоишь в группах"
+    }
+   ]
+  },
+  {
+   "id": 53142,
+   "type": "message",
+   "date": "2025-11-05T17:01:37",
+   "date_unixtime": "1762351297",
+   "edited": "2025-11-05T17:01:45",
+   "edited_unixtime": "1762351305",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "Местные платформы — просто образец того как делать НЕ нужно. 😅 Хрен разберёшься где что и как посмотреть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Местные платформы — просто образец того как делать НЕ нужно. 😅 Хрен разберёшься где что и как посмотреть"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-05T17:01:45"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53143,
+   "type": "message",
+   "date": "2025-11-05T17:02:02",
+   "date_unixtime": "1762351322",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 53132,
+   "text": "Я не про НИР)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не про НИР)"
+    }
+   ]
+  },
+  {
+   "id": 53144,
+   "type": "message",
+   "date": "2025-11-05T17:12:11",
+   "date_unixtime": "1762351931",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "text": "бля, похоже что нет)) Ну лан",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "бля, похоже что нет)) Ну лан"
+    }
+   ]
+  },
+  {
+   "id": 53145,
+   "type": "message",
+   "date": "2025-11-05T17:15:44",
+   "date_unixtime": "1762352144",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "На дпо надо было самому оставлять заявку, там было управление ит проектами, дизайн и анализ данных. Если оставлял заявку, то лучше уточнить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "На дпо надо было самому оставлять заявку, там было управление ит проектами, дизайн и анализ данных. Если оставлял заявку, то лучше уточнить"
+    }
+   ]
+  },
+  {
+   "id": 53146,
+   "type": "message",
+   "date": "2025-11-05T17:16:26",
+   "date_unixtime": "1762352186",
+   "edited": "2025-11-05T17:26:14",
+   "edited_unixtime": "1762352774",
+   "from": "Сергей",
+   "from_id": "user1337432363",
+   "reply_to_message_id": 53145,
+   "text": "Бот ответил что меня нет, значит не оставлял ничего",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Бот ответил что меня нет, значит не оставлял ничего"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/sticker.webp",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-05T17:26:14"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53152,
+   "type": "message",
+   "date": "2025-11-05T19:10:45",
+   "date_unixtime": "1762359045",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 131218,
+   "width": 1280,
+   "height": 679,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53153,
+   "type": "message",
+   "date": "2025-11-05T19:12:33",
+   "date_unixtime": "1762359153",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 135609,
+   "width": 1280,
+   "height": 685,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53154,
+   "type": "message",
+   "date": "2025-11-05T19:15:45",
+   "date_unixtime": "1762359345",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 149819,
+   "width": 1280,
+   "height": 678,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53155,
+   "type": "message",
+   "date": "2025-11-05T19:17:19",
+   "date_unixtime": "1762359439",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 184271,
+   "width": 1280,
+   "height": 681,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53156,
+   "type": "message",
+   "date": "2025-11-05T19:19:48",
+   "date_unixtime": "1762359588",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 122339,
+   "width": 1280,
+   "height": 630,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53157,
+   "type": "message",
+   "date": "2025-11-05T19:23:37",
+   "date_unixtime": "1762359817",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 55100,
+   "width": 1280,
+   "height": 684,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53158,
+   "type": "message",
+   "date": "2025-11-05T19:27:29",
+   "date_unixtime": "1762360049",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 148914,
+   "width": 1280,
+   "height": 633,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53159,
+   "type": "message",
+   "date": "2025-11-05T19:43:43",
+   "date_unixtime": "1762361023",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 117716,
+   "width": 1280,
+   "height": 671,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53160,
+   "type": "message",
+   "date": "2025-11-05T19:44:58",
+   "date_unixtime": "1762361098",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 157241,
+   "width": 1280,
+   "height": 683,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53161,
+   "type": "message",
+   "date": "2025-11-05T19:47:32",
+   "date_unixtime": "1762361252",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 147421,
+   "width": 1280,
+   "height": 682,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53162,
+   "type": "message",
+   "date": "2025-11-05T19:52:10",
+   "date_unixtime": "1762361530",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 93552,
+   "width": 1280,
+   "height": 701,
+   "text": "пример",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пример"
+    }
+   ]
+  },
+  {
+   "id": 53163,
+   "type": "message",
+   "date": "2025-11-05T19:53:34",
+   "date_unixtime": "1762361614",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 82826,
+   "width": 1280,
+   "height": 659,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53164,
+   "type": "message",
+   "date": "2025-11-05T19:54:56",
+   "date_unixtime": "1762361696",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 125916,
+   "width": 1280,
+   "height": 738,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53165,
+   "type": "message",
+   "date": "2025-11-05T19:55:42",
+   "date_unixtime": "1762361742",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "пример будет доступен",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пример будет доступен"
+    }
+   ]
+  },
+  {
+   "id": 53166,
+   "type": "message",
+   "date": "2025-11-05T19:58:31",
+   "date_unixtime": "1762361911",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Таакс, надо в записи прослушать походу.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Таакс, надо в записи прослушать походу."
+    }
+   ]
+  },
+  {
+   "id": 53213,
+   "type": "message",
+   "date": "2025-11-06T13:15:51",
+   "date_unixtime": "1762424151",
+   "edited": "2025-11-06T15:16:19",
+   "edited_unixtime": "1762431379",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "reply_to_message_id": 53166,
+   "text": "Да, много чего о процессе рассказывал. на слайдах основа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да, много чего о процессе рассказывал. на слайдах основа"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-06T15:16:19"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53546,
+   "type": "message",
+   "date": "2025-11-10T19:29:00",
+   "date_unixtime": "1762792140",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "А кто распределение на команды заполнил ?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А кто распределение на команды заполнил ?"
+    }
+   ]
+  },
+  {
+   "id": 53547,
+   "type": "message",
+   "date": "2025-11-10T21:01:21",
+   "date_unixtime": "1762797681",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Я заполнял форму.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я заполнял форму."
+    }
+   ]
+  },
+  {
+   "id": 53548,
+   "type": "message",
+   "date": "2025-11-10T21:10:55",
+   "date_unixtime": "1762798255",
+   "edited": "2025-11-10T21:11:53",
+   "edited_unixtime": "1762798313",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 79252,
+   "width": 1280,
+   "height": 633,
+   "text": "Кстати, пора бы выбрать и описать кейс. У кого когда будет время чтобы созвониться на час-полтора? Я готов в субботу после 18-00 примерно. Или после 20-00 вт, ср, чт. на этой неделе",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кстати, пора бы выбрать и описать кейс. У кого когда будет время чтобы созвониться на час-полтора? Я готов в субботу после 18-00 примерно. Или после 20-00 вт, ср, чт. на этой неделе"
+    }
+   ]
+  },
+  {
+   "id": 53549,
+   "type": "message",
+   "date": "2025-11-10T21:11:47",
+   "date_unixtime": "1762798307",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "я, в принципе, в любое время, только надо дня за 2 предупредить, когда именно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я, в принципе, в любое время, только надо дня за 2 предупредить, когда именно"
+    }
+   ]
+  },
+  {
+   "id": 53550,
+   "type": "message",
+   "date": "2025-11-10T21:13:39",
+   "date_unixtime": "1762798419",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "А что если в эту среду или четверг в 21-00? Или  всё таки в субботу?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А что если в эту среду или четверг в 21-00? Или  всё таки в субботу?"
+    }
+   ]
+  },
+  {
+   "id": 53551,
+   "type": "message",
+   "date": "2025-11-10T21:15:06",
+   "date_unixtime": "1762798506",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "reply_to_message_id": 53547,
+   "text": "Я тоже… ну ладно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я тоже… ну ладно"
+    }
+   ]
+  },
+  {
+   "id": 53552,
+   "type": "message",
+   "date": "2025-11-10T21:15:26",
+   "date_unixtime": "1762798526",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/1gjv3tVVDYOeXPqOjohb5OzRcPsrZxfxY/edit?usp=sharing&ouid=107856226669522395809&rtpof=true&sd=true"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/1gjv3tVVDYOeXPqOjohb5OzRcPsrZxfxY/edit?usp=sharing&ouid=107856226669522395809&rtpof=true&sd=true"
+    }
+   ]
+  },
+  {
+   "id": 53553,
+   "type": "message",
+   "date": "2025-11-10T21:15:45",
+   "date_unixtime": "1762798545",
+   "edited": "2025-11-10T21:16:17",
+   "edited_unixtime": "1762798577",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "reply_to_message_id": 53550,
+   "text": "Четверг неплохо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Четверг неплохо"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-10T21:16:17"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53554,
+   "type": "message",
+   "date": "2025-11-10T21:16:06",
+   "date_unixtime": "1762798566",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 53551,
+   "text": "Ну мы же в описании кейса команду опишем, так что норм",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну мы же в описании кейса команду опишем, так что норм"
+    }
+   ]
+  },
+  {
+   "id": 53555,
+   "type": "message",
+   "date": "2025-11-10T21:18:20",
+   "date_unixtime": "1762798700",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "poll": {
+    "question": "Дата первого созвона?",
+    "closed": false,
+    "total_voters": 4,
+    "answers": [
+     {
+      "text": "Среда 12.11 в 21-00",
+      "voters": 2,
+      "chosen": false
+     },
+     {
+      "text": "Четверг 13.11 в 21-00",
+      "voters": 2,
+      "chosen": true
+     },
+     {
+      "text": "Суббота 15.11 в 18-00",
+      "voters": 0,
+      "chosen": false
+     },
+     {
+      "text": "Суббота другое время в коментах",
+      "voters": 0,
+      "chosen": false
+     }
+    ]
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53650,
+   "type": "message",
+   "date": "2025-11-11T17:31:24",
+   "date_unixtime": "1762871484",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 53555,
+   "text": "Итак, нужен 5-й решающий голос) Среда или четверг?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Итак, нужен 5-й решающий голос) Среда или четверг?"
+    }
+   ]
+  },
+  {
+   "id": 53651,
+   "type": "message",
+   "date": "2025-11-11T17:33:21",
+   "date_unixtime": "1762871601",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Сергей не записан на дпо) можно подкинуть монетку",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сергей не записан на дпо) можно подкинуть монетку"
+    }
+   ]
+  },
+  {
+   "id": 53652,
+   "type": "message",
+   "date": "2025-11-11T17:37:01",
+   "date_unixtime": "1762871821",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 53651,
+   "text": "Да ладно) Так что нас четверо теперь?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да ладно) Так что нас четверо теперь?"
+    }
+   ]
+  },
+  {
+   "id": 53653,
+   "type": "message",
+   "date": "2025-11-11T17:37:17",
+   "date_unixtime": "1762871837",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "reply_to_message_id": 53651,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_size": 521007,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10917,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 11,
+   "width": 480,
+   "height": 320,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53654,
+   "type": "message",
+   "date": "2025-11-11T17:38:34",
+   "date_unixtime": "1762871914",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 17584,
+   "width": 397,
+   "height": 425,
+   "text": "Достаточно честно?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Достаточно честно?)"
+    }
+   ]
+  },
+  {
+   "id": 53655,
+   "type": "message",
+   "date": "2025-11-11T17:41:33",
+   "date_unixtime": "1762872093",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "reply_to_message_id": 53654,
+   "text": "))))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "))))"
+    }
+   ]
+  },
+  {
+   "id": 53656,
+   "type": "message",
+   "date": "2025-11-11T17:48:40",
+   "date_unixtime": "1762872520",
+   "edited": "2025-11-13T11:05:40",
+   "edited_unixtime": "1763021140",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всё решили. В четверг 13.11 в 21-00 делаем ВКС стартовый под запись на всякий случай. Отработаем по методичке, обсудим наши варианты. Может сразу выберем и распределим задачи по дз. Ссылку на ВКС скину позже. Надеюсь у всех получиться.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всё решили. В четверг 13.11 в 21-00 делаем ВКС стартовый под запись на всякий случай. Отработаем по методичке, обсудим наши варианты. Может сразу выберем и распределим задачи по дз. Ссылку на ВКС скину позже. Надеюсь у всех получиться."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-11-11T18:09:27"
+       },
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-11T17:55:16"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53950,
+   "type": "message",
+   "date": "2025-11-13T17:56:27",
+   "date_unixtime": "1763045787",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ]
+  },
+  {
+   "id": 53951,
+   "type": "message",
+   "date": "2025-11-13T17:56:38",
+   "date_unixtime": "1763045798",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 53950,
+   "text": "Всем привет, до встречи в 21-00",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, до встречи в 21-00"
+    }
+   ]
+  },
+  {
+   "id": 53952,
+   "type": "message",
+   "date": "2025-11-13T20:50:16",
+   "date_unixtime": "1763056216",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всем привет, все на связи?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, все на связи?"
+    }
+   ]
+  },
+  {
+   "id": 53953,
+   "type": "message",
+   "date": "2025-11-13T20:50:55",
+   "date_unixtime": "1763056255",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Привет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет"
+    }
+   ]
+  },
+  {
+   "id": 53955,
+   "type": "message",
+   "date": "2025-11-13T20:51:02",
+   "date_unixtime": "1763056262",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Подключаюсь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Подключаюсь"
+    }
+   ]
+  },
+  {
+   "id": 53956,
+   "type": "message",
+   "date": "2025-11-13T20:51:15",
+   "date_unixtime": "1763056275",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ждём ещё остальных",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ждём ещё остальных"
+    }
+   ]
+  },
+  {
+   "id": 53962,
+   "type": "message",
+   "date": "2025-11-13T20:57:53",
+   "date_unixtime": "1763056673",
+   "edited": "2025-11-13T20:58:26",
+   "edited_unixtime": "1763056706",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "text": "Подключился",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Подключился"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-13T20:58:26"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 53963,
+   "type": "message",
+   "date": "2025-11-13T20:58:34",
+   "date_unixtime": "1763056714",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ждём Алину",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ждём Алину"
+    }
+   ]
+  },
+  {
+   "id": 53964,
+   "type": "message",
+   "date": "2025-11-13T21:23:11",
+   "date_unixtime": "1763058191",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Алина: формирование состава команды, проблемы и\nгипотезы проекта (35% от работы команды).",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Алина: формирование состава команды, проблемы и\nгипотезы проекта (35% от работы команды)."
+    }
+   ]
+  },
+  {
+   "id": 53965,
+   "type": "message",
+   "date": "2025-11-13T21:24:04",
+   "date_unixtime": "1763058244",
+   "edited": "2025-11-22T23:00:13",
+   "edited_unixtime": "1763841613",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Арсений: разработка концепции проекта, формулировка цели\nпо SMART (25% от работы команды).",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Арсений: разработка концепции проекта, формулировка цели\nпо SMART (25% от работы команды)."
+    }
+   ]
+  },
+  {
+   "id": 53966,
+   "type": "message",
+   "date": "2025-11-13T21:24:25",
+   "date_unixtime": "1763058265",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Данис: формирование списка этапов проекта и\nдекомпозиция задач в рамках этапов (20% от работы команды).",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Данис: формирование списка этапов проекта и\nдекомпозиция задач в рамках этапов (20% от работы команды)."
+    }
+   ]
+  },
+  {
+   "id": 53967,
+   "type": "message",
+   "date": "2025-11-13T21:24:39",
+   "date_unixtime": "1763058279",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Владимир: формирование концепции с описанием и\nфункционалом разрабатываемого продукта (20% от работы\nкоманды).",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Владимир: формирование концепции с описанием и\nфункционалом разрабатываемого продукта (20% от работы\nкоманды)."
+    }
+   ]
+  },
+  {
+   "id": 53968,
+   "type": "message",
+   "date": "2025-11-13T21:25:53",
+   "date_unixtime": "1763058353",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Драфты скидываем до 20.11",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Драфты скидываем до 20.11"
+    }
+   ]
+  },
+  {
+   "id": 54732,
+   "type": "message",
+   "date": "2025-11-20T15:27:51",
+   "date_unixtime": "1763641671",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всем привет.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет."
+    }
+   ]
+  },
+  {
+   "id": 54733,
+   "type": "message",
+   "date": "2025-11-20T15:28:10",
+   "date_unixtime": "1763641690",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Как дела с ДЗ?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как дела с ДЗ?"
+    }
+   ]
+  },
+  {
+   "id": 54734,
+   "type": "message",
+   "date": "2025-11-20T15:28:54",
+   "date_unixtime": "1763641734",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Сам спрашиваю, а сам ещё не сделал)) Но дедлайн до 23.59 сегодняшнего дня.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сам спрашиваю, а сам ещё не сделал)) Но дедлайн до 23.59 сегодняшнего дня."
+    }
+   ]
+  },
+  {
+   "id": 54735,
+   "type": "message",
+   "date": "2025-11-20T15:45:08",
+   "date_unixtime": "1763642708",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Сегодня встречаемся или только скидывает дз?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сегодня встречаемся или только скидывает дз?"
+    }
+   ]
+  },
+  {
+   "id": 54736,
+   "type": "message",
+   "date": "2025-11-20T15:46:06",
+   "date_unixtime": "1763642766",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Только кидаем, я соберу до понедельника 24го и потом созвонимся.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Только кидаем, я соберу до понедельника 24го и потом созвонимся."
+    }
+   ]
+  },
+  {
+   "id": 54737,
+   "type": "message",
+   "date": "2025-11-20T15:46:42",
+   "date_unixtime": "1763642802",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "У нас же дедлайн сдачи до 30го верно?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У нас же дедлайн сдачи до 30го верно?"
+    }
+   ]
+  },
+  {
+   "id": 54749,
+   "type": "message",
+   "date": "2025-11-20T19:00:45",
+   "date_unixtime": "1763654445",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 54737,
+   "text": "судя по страничке с ДЗ - да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "судя по страничке с ДЗ - да"
+    }
+   ]
+  },
+  {
+   "id": 54750,
+   "type": "message",
+   "date": "2025-11-20T19:01:42",
+   "date_unixtime": "1763654502",
+   "edited": "2025-11-20T20:44:33",
+   "edited_unixtime": "1763660673",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ну тогда дедлайн можно продлить до сб. и тогда соберу всё",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну тогда дедлайн можно продлить до сб. и тогда соберу всё"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-11-20T20:44:33"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55002,
+   "type": "message",
+   "date": "2025-11-22T17:41:28",
+   "date_unixtime": "1763822488",
+   "edited": "2025-11-22T17:52:46",
+   "edited_unixtime": "1763823166",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Команда разработки.docx",
+   "file_size": 16684,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "Вот первый вариант, старалась внести только ключевые моменты, если нужно расписать или что то подправить, жду ваших коментариев",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вот первый вариант, старалась внести только ключевые моменты, если нужно расписать или что то подправить, жду ваших коментариев"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-22T17:52:46"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55016,
+   "type": "message",
+   "date": "2025-11-22T23:23:41",
+   "date_unixtime": "1763843021",
+   "edited": "2025-11-22T23:27:45",
+   "edited_unixtime": "1763843265",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Семейный_органайзер_подписок_и_платежей.docx",
+   "file_size": 19613,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-22T23:27:45"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55047,
+   "type": "message",
+   "date": "2025-11-23T16:14:16",
+   "date_unixtime": "1763903656",
+   "edited": "2025-11-23T16:31:47",
+   "edited_unixtime": "1763904707",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "этапы и задачи.docx",
+   "file_size": 292719,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-23T16:31:47"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55144,
+   "type": "message",
+   "date": "2025-11-24T20:15:41",
+   "date_unixtime": "1764004541",
+   "edited": "2025-11-24T20:22:23",
+   "edited_unixtime": "1764004943",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Концепция и функционал.docx",
+   "file_size": 18309,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "Моя часть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Моя часть"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-24T20:22:23"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55145,
+   "type": "message",
+   "date": "2025-11-24T20:16:00",
+   "date_unixtime": "1764004560",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Ща как соберём доку)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ща как соберём доку)"
+    }
+   ]
+  },
+  {
+   "id": 55172,
+   "type": "message",
+   "date": "2025-11-24T21:37:06",
+   "date_unixtime": "1764009426",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Кейс_Практика_1_v3.docx",
+   "file_size": 35487,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "Итак, выкладываю для вычитки и замечаний. Жду до пятницы, корректирую и отправляем.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Итак, выкладываю для вычитки и замечаний. Жду до пятницы, корректирую и отправляем."
+    }
+   ]
+  },
+  {
+   "id": 55173,
+   "type": "message",
+   "date": "2025-11-24T21:44:38",
+   "date_unixtime": "1764009878",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Общий вопрос команде. Будем вести работу в Weeek как нам рекомендовали? Ну мы по сути должны были работать над описанием кейса в Weeek, но это была только рекомендация. Я думаю на будущее нужно нам это или нет?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Общий вопрос команде. Будем вести работу в Weeek как нам рекомендовали? Ну мы по сути должны были работать над описанием кейса в Weeek, но это была только рекомендация. Я думаю на будущее нужно нам это или нет?"
+    }
+   ]
+  },
+  {
+   "id": 55272,
+   "type": "message",
+   "date": "2025-11-26T05:10:38",
+   "date_unixtime": "1764123038",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 55172,
+   "text": "мне не нравится. Итоговый результат будто вообще не основан на наших работах",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мне не нравится. Итоговый результат будто вообще не основан на наших работах"
+    }
+   ]
+  },
+  {
+   "id": 55273,
+   "type": "message",
+   "date": "2025-11-26T07:02:04",
+   "date_unixtime": "1764129724",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "+",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "+"
+    }
+   ]
+  },
+  {
+   "id": 55275,
+   "type": "message",
+   "date": "2025-11-26T09:06:16",
+   "date_unixtime": "1764137176",
+   "edited": "2025-11-26T09:06:44",
+   "edited_unixtime": "1764137204",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55272,
+   "text": "Привет, принял. Можете подправитт в своём изложении? Или мне просто вставить вашу редакцию?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет, принял. Можете подправитт в своём изложении? Или мне просто вставить вашу редакцию?"
+    }
+   ]
+  },
+  {
+   "id": 55302,
+   "type": "message",
+   "date": "2025-11-26T14:30:51",
+   "date_unixtime": "1764156651",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 55275,
+   "text": "Привет+\nЯ добавлю информацию в свою работу. Когда я делал свою работу, то ориентировался на работу Арсения, чтобы был плюс минус общий контекст, т.е. я вижу ситуацию так, что объединение наших работ уже должно складываться в какую-то итоговую картину",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет+\nЯ добавлю информацию в свою работу. Когда я делал свою работу, то ориентировался на работу Арсения, чтобы был плюс минус общий контекст, т.е. я вижу ситуацию так, что объединение наших работ уже должно складываться в какую-то итоговую картину"
+    }
+   ]
+  },
+  {
+   "id": 55307,
+   "type": "message",
+   "date": "2025-11-26T14:37:59",
+   "date_unixtime": "1764157079",
+   "edited": "2025-11-26T14:41:41",
+   "edited_unixtime": "1764157301",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55302,
+   "text": "Отлично, давай, тогда соберёшь и скинешь нам поглядеть.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отлично, давай, тогда соберёшь и скинешь нам поглядеть."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-26T14:41:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55331,
+   "type": "message",
+   "date": "2025-11-26T16:41:29",
+   "date_unixtime": "1764164489",
+   "edited": "2025-11-26T18:47:57",
+   "edited_unixtime": "1764172077",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Описание_разрабатываемого_продукта.pdf",
+   "file_size": 206776,
+   "mime_type": "application/pdf",
+   "text": [
+    "я добавил себе какое-то количество задач в этапы. При сборке итогового артефакта столкнулся с проблемой, что работы Арсения и Владимира схожи. \nЧтобы учесть вклад каждого:\nу Арсения взял разработку концепции проекта и формулировку цели по SMART.\nУ Владимира описание функционала разрабатываемого продукта и MVP\n\nполученный результат\n",
+    {
+     "type": "link",
+     "text": "https://docs.google.com/document/d/1kWyqDv2H3rtDfciwlQ0c62heGogZH-mpjME5czJQmFg/edit?tab=t.0"
+    },
+    "\n\n\nТак как ms office у меня нет, делал в гугл доках"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я добавил себе какое-то количество задач в этапы. При сборке итогового артефакта столкнулся с проблемой, что работы Арсения и Владимира схожи. \nЧтобы учесть вклад каждого:\nу Арсения взял разработку концепции проекта и формулировку цели по SMART.\nУ Владимира описание функционала разрабатываемого продукта и MVP\n\nполученный результат\n"
+    },
+    {
+     "type": "link",
+     "text": "https://docs.google.com/document/d/1kWyqDv2H3rtDfciwlQ0c62heGogZH-mpjME5czJQmFg/edit?tab=t.0"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n\nТак как ms office у меня нет, делал в гугл доках"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-11-26T18:47:57"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55340,
+   "type": "message",
+   "date": "2025-11-26T18:45:22",
+   "date_unixtime": "1764171922",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55331,
+   "text": "Мне норм в принципе. Только вопрос, а зачем заключение в конце? По шаблону же типа делаем) И ты не указал процент участия.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мне норм в принципе. Только вопрос, а зачем заключение в конце? По шаблону же типа делаем) И ты не указал процент участия."
+    }
+   ]
+  },
+  {
+   "id": 55341,
+   "type": "message",
+   "date": "2025-11-26T18:45:43",
+   "date_unixtime": "1764171943",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55340,
+   "text": "Если ни у кого замечаний нет, то я могу отправить на проверку.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если ни у кого замечаний нет, то я могу отправить на проверку."
+    }
+   ]
+  },
+  {
+   "id": 55342,
+   "type": "message",
+   "date": "2025-11-26T18:45:58",
+   "date_unixtime": "1764171958",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "reply_to_message_id": 55341,
+   "text": "Я за",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я за"
+    }
+   ]
+  },
+  {
+   "id": 55343,
+   "type": "message",
+   "date": "2025-11-26T18:48:09",
+   "date_unixtime": "1764172089",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да"
+    }
+   ]
+  },
+  {
+   "id": 55344,
+   "type": "message",
+   "date": "2025-11-26T18:49:19",
+   "date_unixtime": "1764172159",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 55340,
+   "text": "Заключение добавил просто чтоб материал не оборвался. Может быть действительно не надо\n\nПроцентаж не добавил, так как в моменте показалось, что это как-то грубо, оценивать, кто и сколько сделал. Но это вроде требования к работе, так что да, надо добавить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Заключение добавил просто чтоб материал не оборвался. Может быть действительно не надо\n\nПроцентаж не добавил, так как в моменте показалось, что это как-то грубо, оценивать, кто и сколько сделал. Но это вроде требования к работе, так что да, надо добавить"
+    }
+   ]
+  },
+  {
+   "id": 55345,
+   "type": "message",
+   "date": "2025-11-26T18:50:06",
+   "date_unixtime": "1764172206",
+   "edited": "2025-11-26T18:51:37",
+   "edited_unixtime": "1764172297",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55344,
+   "text": "ну я там же в начале добавлю проценты, заключение тогда убираем?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну я там же в начале добавлю проценты, заключение тогда убираем?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-26T18:51:37"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55346,
+   "type": "message",
+   "date": "2025-11-26T18:51:27",
+   "date_unixtime": "1764172287",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "да, хорошо, я в любом случае не против любых изменений и замечаний, просто высказал свою точку зрения",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да, хорошо, я в любом случае не против любых изменений и замечаний, просто высказал свою точку зрения"
+    }
+   ]
+  },
+  {
+   "id": 55347,
+   "type": "message",
+   "date": "2025-11-26T18:52:01",
+   "date_unixtime": "1764172321",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55346,
+   "text": "Ок",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ок"
+    }
+   ]
+  },
+  {
+   "id": 55348,
+   "type": "message",
+   "date": "2025-11-26T18:58:47",
+   "date_unixtime": "1764172727",
+   "edited": "2025-11-26T18:59:30",
+   "edited_unixtime": "1764172770",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 50749,
+   "width": 706,
+   "height": 986,
+   "text": "ой, я не ориентировался на шаблон, тогда его надо еще чуть перетасовать, так как проблемы, которые могут возникнуть, я закинул выше команды разработки (чтобы список команды целиком был на отдельном листе). И еще, по шаблону требуется выбрать какой-то фреймворк, эта задача никому не досталась.\n Вообще,смотря на этапы проекта, это выглядит как waterfall. Будем ли это переделывать, или просто отпишем, что это agile, и в наши спринты будут распределены задачи из этапов разработки бэка и фронта. Заканчиваться будут такие спринты ретроспективой, а начинаться планированием задач",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ой, я не ориентировался на шаблон, тогда его надо еще чуть перетасовать, так как проблемы, которые могут возникнуть, я закинул выше команды разработки (чтобы список команды целиком был на отдельном листе). И еще, по шаблону требуется выбрать какой-то фреймворк, эта задача никому не досталась.\n Вообще,смотря на этапы проекта, это выглядит как waterfall. Будем ли это переделывать, или просто отпишем, что это agile, и в наши спринты будут распределены задачи из этапов разработки бэка и фронта. Заканчиваться будут такие спринты ретроспективой, а начинаться планированием задач"
+    }
+   ]
+  },
+  {
+   "id": 55350,
+   "type": "message",
+   "date": "2025-11-26T19:09:54",
+   "date_unixtime": "1764173394",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55348,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Кейс_Практика_1_v4.docx",
+   "file_size": 1882159,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "Я отформатировал твой вариант. Этапы в шаблоне предполагают грубый план как я понял. А мы же на таком этапе типа, когда несколько лекций прошло, ну и мы решили выбрать то что нам ближе. Я думаю это не хуже, а лучше. Но нужно учесть, что в дальнейшем мы будем отталкиваться от этого описания. Но! никто нам не запрещает менять или корректировать наш путь реализации, т.к. это и есть ситуация которая может быть и в реальной жизни.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я отформатировал твой вариант. Этапы в шаблоне предполагают грубый план как я понял. А мы же на таком этапе типа, когда несколько лекций прошло, ну и мы решили выбрать то что нам ближе. Я думаю это не хуже, а лучше. Но нужно учесть, что в дальнейшем мы будем отталкиваться от этого описания. Но! никто нам не запрещает менять или корректировать наш путь реализации, т.к. это и есть ситуация которая может быть и в реальной жизни."
+    }
+   ]
+  },
+  {
+   "id": 55358,
+   "type": "message",
+   "date": "2025-11-26T19:49:37",
+   "date_unixtime": "1764175777",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "reply_to_message_id": 55350,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Описание_разрабатываемого_продукта_1.pdf",
+   "file_size": 225448,
+   "mime_type": "application/pdf",
+   "text": [
+    "добавил новую роль в команду разработки: Scrum мастер и выбрал использование фреймворка Scrum, давай внесем это в итоговый результат и у меня больше не будет вопросов\n\n",
+    {
+     "type": "link",
+     "text": "https://docs.google.com/document/d/1kWyqDv2H3rtDfciwlQ0c62heGogZH-mpjME5czJQmFg/edit?tab=t.0"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "добавил новую роль в команду разработки: Scrum мастер и выбрал использование фреймворка Scrum, давай внесем это в итоговый результат и у меня больше не будет вопросов\n\n"
+    },
+    {
+     "type": "link",
+     "text": "https://docs.google.com/document/d/1kWyqDv2H3rtDfciwlQ0c62heGogZH-mpjME5czJQmFg/edit?tab=t.0"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 55359,
+   "type": "message",
+   "date": "2025-11-26T19:49:57",
+   "date_unixtime": "1764175797",
+   "edited": "2025-11-26T19:50:02",
+   "edited_unixtime": "1764175802",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55358,
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-26T19:50:02"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55361,
+   "type": "message",
+   "date": "2025-11-26T19:57:55",
+   "date_unixtime": "1764176275",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55358,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 12025,
+   "width": 651,
+   "height": 83,
+   "text": "Для решения каких проблем? Может ка-то перефразировать? Типа, так: \"для реализации проекта был выбран фреймворк Scrum (в составе Agile-методологии)\"",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Для решения каких проблем? Может ка-то перефразировать? Типа, так: \"для реализации проекта был выбран фреймворк Scrum (в составе Agile-методологии)\""
+    }
+   ]
+  },
+  {
+   "id": 55362,
+   "type": "message",
+   "date": "2025-11-26T19:58:46",
+   "date_unixtime": "1764176326",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55361,
+   "text": "Или вставить не после таблицы, а сразу после описания проблемм командной работы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Или вставить не после таблицы, а сразу после описания проблемм командной работы"
+    }
+   ]
+  },
+  {
+   "id": 55363,
+   "type": "message",
+   "date": "2025-11-26T20:00:02",
+   "date_unixtime": "1764176402",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 78558,
+   "width": 629,
+   "height": 598,
+   "text": "это к этим проблемам относилось, я скопировал дословную формулировку из шаблона. Можем переиначить в любую сторону",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это к этим проблемам относилось, я скопировал дословную формулировку из шаблона. Можем переиначить в любую сторону"
+    }
+   ]
+  },
+  {
+   "id": 55364,
+   "type": "message",
+   "date": "2025-11-26T20:01:45",
+   "date_unixtime": "1764176505",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55363,
+   "text": "Да я понял, может просто вставить сразу после описания проблем, а не после таблицы с командой?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да я понял, может просто вставить сразу после описания проблем, а не после таблицы с командой?"
+    }
+   ]
+  },
+  {
+   "id": 55365,
+   "type": "message",
+   "date": "2025-11-26T20:03:05",
+   "date_unixtime": "1764176585",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "можно+ просто хочется постараться, чтобы таблица была на отдельной странице, чтобы она не размазалась по нескольким листам",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "можно+ просто хочется постараться, чтобы таблица была на отдельной странице, чтобы она не размазалась по нескольким листам"
+    }
+   ]
+  },
+  {
+   "id": 55366,
+   "type": "message",
+   "date": "2025-11-26T20:03:52",
+   "date_unixtime": "1764176632",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55365,
+   "text": "Ок",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ок"
+    }
+   ]
+  },
+  {
+   "id": 55368,
+   "type": "message",
+   "date": "2025-11-26T20:10:20",
+   "date_unixtime": "1764177020",
+   "edited": "2025-11-26T20:11:44",
+   "edited_unixtime": "1764177104",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Кейс_Практика_1_v6.pdf",
+   "file_size": 245016,
+   "mime_type": "application/pdf",
+   "text": "Финальный вариант. Многовато страниц, но думаю норм, дочитают)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Финальный вариант. Многовато страниц, но думаю норм, дочитают)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-26T20:11:44"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55369,
+   "type": "message",
+   "date": "2025-11-26T20:11:51",
+   "date_unixtime": "1764177111",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "мне нравится+",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мне нравится+"
+    }
+   ]
+  },
+  {
+   "id": 55370,
+   "type": "message",
+   "date": "2025-11-26T20:12:42",
+   "date_unixtime": "1764177162",
+   "edited": "2025-11-27T08:25:15",
+   "edited_unixtime": "1764221115",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Плюсуйте и отправляю на проверку)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Плюсуйте и отправляю на проверку)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-11-27T08:25:15"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55371,
+   "type": "message",
+   "date": "2025-11-26T20:14:46",
+   "date_unixtime": "1764177286",
+   "edited": "2025-11-27T08:25:12",
+   "edited_unixtime": "1764221112",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55369,
+   "text": [
+    "Спасибо за вовлечённость ",
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибо за вовлечённость "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-11-26T20:20:06"
+       },
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-26T20:14:53"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55456,
+   "type": "message",
+   "date": "2025-11-27T18:15:09",
+   "date_unixtime": "1764256509",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всем привет, появилось задание №2.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, появилось задание №2."
+    }
+   ]
+  },
+  {
+   "id": 55457,
+   "type": "message",
+   "date": "2025-11-27T18:15:11",
+   "date_unixtime": "1764256511",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 81338,
+   "width": 913,
+   "height": 808,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 55458,
+   "type": "message",
+   "date": "2025-11-27T18:15:57",
+   "date_unixtime": "1764256557",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Пример USM.pdf",
+   "file_size": 168756,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 55459,
+   "type": "message",
+   "date": "2025-11-27T18:15:57",
+   "date_unixtime": "1764256557",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Практика 2 Product backlog Kanban.pdf",
+   "file_size": 181863,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 55460,
+   "type": "message",
+   "date": "2025-11-27T18:15:57",
+   "date_unixtime": "1764256557",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Пример Kanban_desk.pdf",
+   "file_size": 211741,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 55461,
+   "type": "message",
+   "date": "2025-11-27T18:17:20",
+   "date_unixtime": "1764256640",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Предлагаю, ознакомиться с заданием пока, если кто сможет можете начать выполнение, а созвон предлагаю в сб. вечером примерно в 21-00 предварительно.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Предлагаю, ознакомиться с заданием пока, если кто сможет можете начать выполнение, а созвон предлагаю в сб. вечером примерно в 21-00 предварительно."
+    }
+   ]
+  },
+  {
+   "id": 55462,
+   "type": "message",
+   "date": "2025-11-27T19:19:27",
+   "date_unixtime": "1764260367",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Не в выходные, плиз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не в выходные, плиз"
+    }
+   ]
+  },
+  {
+   "id": 55470,
+   "type": "message",
+   "date": "2025-11-27T20:30:56",
+   "date_unixtime": "1764264656",
+   "edited": "2025-11-27T20:46:47",
+   "edited_unixtime": "1764265607",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "В понедельник 01.12 в 21-00?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В понедельник 01.12 в 21-00?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-27T20:46:47"
+       },
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-11-27T20:44:02"
+       },
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-11-27T20:31:50"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55728,
+   "type": "message",
+   "date": "2025-11-30T20:07:04",
+   "date_unixtime": "1764522424",
+   "edited": "2025-11-30T23:03:02",
+   "edited_unixtime": "1764532982",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 30397,
+   "width": 752,
+   "height": 264,
+   "text": "Первое задание принято!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Первое задание принято!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-11-30T23:03:02"
+       },
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-11-30T20:29:20"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55729,
+   "type": "message",
+   "date": "2025-11-30T20:07:04",
+   "date_unixtime": "1764522424",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 15536,
+   "width": 648,
+   "height": 284,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 55922,
+   "type": "message",
+   "date": "2025-12-01T20:51:14",
+   "date_unixtime": "1764611474",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Приветик, ссылка та же ?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Приветик, ссылка та же ?"
+    }
+   ]
+  },
+  {
+   "id": 55925,
+   "type": "message",
+   "date": "2025-12-01T20:54:50",
+   "date_unixtime": "1764611690",
+   "from": "Arseniy",
+   "from_id": "user369364149",
+   "text": "Добрый вечер! Сегодня к сожалению не смогу подключиться, только в дороге к дому. Так что готов к любой задачке, которую мне определите 🙏🏻",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый вечер! Сегодня к сожалению не смогу подключиться, только в дороге к дому. Так что готов к любой задачке, которую мне определите 🙏🏻"
+    }
+   ]
+  },
+  {
+   "id": 55926,
+   "type": "message",
+   "date": "2025-12-01T20:57:30",
+   "date_unixtime": "1764611850",
+   "edited": "2025-12-01T21:01:53",
+   "edited_unixtime": "1764612113",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 55922,
+   "text": "Ребята, я сегодня не успеваю на созвон. Давайте перенесём на другой день.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ребята, я сегодня не успеваю на созвон. Давайте перенесём на другой день."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-01T21:01:53"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55927,
+   "type": "message",
+   "date": "2025-12-01T20:57:39",
+   "date_unixtime": "1764611859",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Ок",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ок"
+    }
+   ]
+  },
+  {
+   "id": 56483,
+   "type": "message",
+   "date": "2025-12-05T18:42:21",
+   "date_unixtime": "1764949341",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всем привет, на когда запланируем созвон? Сегондя я ещё не смогу.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, на когда запланируем созвон? Сегондя я ещё не смогу."
+    }
+   ]
+  },
+  {
+   "id": 56484,
+   "type": "message",
+   "date": "2025-12-05T18:44:03",
+   "date_unixtime": "1764949443",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Можно в вс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Можно в вс"
+    }
+   ]
+  },
+  {
+   "id": 56485,
+   "type": "message",
+   "date": "2025-12-05T18:44:07",
+   "date_unixtime": "1764949447",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Или уже пн",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Или уже пн"
+    }
+   ]
+  },
+  {
+   "id": 56486,
+   "type": "message",
+   "date": "2025-12-05T18:44:28",
+   "date_unixtime": "1764949468",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Как остальные скажут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как остальные скажут"
+    }
+   ]
+  },
+  {
+   "id": 56489,
+   "type": "message",
+   "date": "2025-12-05T19:38:45",
+   "date_unixtime": "1764952725",
+   "edited": "2025-12-05T19:39:29",
+   "edited_unixtime": "1764952769",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Я готов и вс и в пн примерно в 21-00. Мы думаю за пол часа справимся. Нужно ознакомиться с заданием заранее.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я готов и вс и в пн примерно в 21-00. Мы думаю за пол часа справимся. Нужно ознакомиться с заданием заранее."
+    }
+   ]
+  },
+  {
+   "id": 56490,
+   "type": "message",
+   "date": "2025-12-05T19:41:34",
+   "date_unixtime": "1764952894",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Давай голосование 🗳️",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Давай голосование 🗳️"
+    }
+   ]
+  },
+  {
+   "id": 56491,
+   "type": "message",
+   "date": "2025-12-05T19:44:44",
+   "date_unixtime": "1764953084",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "poll": {
+    "question": "Выбираем дату созвона, время 21-00, продолжительность 30 мин.",
+    "closed": false,
+    "total_voters": 3,
+    "answers": [
+     {
+      "text": "Вс. 07.12.25",
+      "voters": 2,
+      "chosen": false
+     },
+     {
+      "text": "Пн. 08.12.25",
+      "voters": 1,
+      "chosen": true
+     }
+    ]
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56503,
+   "type": "message",
+   "date": "2025-12-07T13:20:46",
+   "date_unixtime": "1765102846",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56491,
+   "text": "Привет. Тогда сегодня планируем созвон)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет. Тогда сегодня планируем созвон)"
+    }
+   ]
+  },
+  {
+   "id": 56504,
+   "type": "message",
+   "date": "2025-12-07T13:21:05",
+   "date_unixtime": "1765102865",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Окей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Окей"
+    }
+   ]
+  },
+  {
+   "id": 56507,
+   "type": "message",
+   "date": "2025-12-07T19:44:39",
+   "date_unixtime": "1765125879",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ]
+  },
+  {
+   "id": 56508,
+   "type": "message",
+   "date": "2025-12-07T19:44:49",
+   "date_unixtime": "1765125889",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56507,
+   "text": "Встречаемся в 21-00",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Встречаемся в 21-00"
+    }
+   ]
+  },
+  {
+   "id": 56509,
+   "type": "message",
+   "date": "2025-12-07T21:03:00",
+   "date_unixtime": "1765130580",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    " Ты подключаешься сегодня?"
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": " Ты подключаешься сегодня?"
+    }
+   ]
+  },
+  {
+   "id": 56510,
+   "type": "message",
+   "date": "2025-12-07T21:42:38",
+   "date_unixtime": "1765132958",
+   "edited": "2025-12-08T19:01:44",
+   "edited_unixtime": "1765209704",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Практика 2. Работа с Product Backlog в рамках Kanban-метода"
+    },
+    "\n\n1. Для каждой категории пользователей продукта выделите хотя бы одну User Story (US) средней сложности (2-3 US). Таблицу сделаю и скину вам ссылку. ",
+    {
+     "type": "bold",
+     "text": "Срок до 10.12.25"
+    },
+    "\n\n",
+    {
+     "type": "bold",
+     "text": "Категории:"
+    },
+    "\n• Пользователи – описывает US Алина (1-3 US)\n• Администратор – описывает US Владимир (1-3 US)\n• Менеджер - описывает US Арсений (1-3 US)\n• Маркетолог - описывает US Данис(1-3 US)\n\n2. Каждому участнику стоит заранее подготовить своё предложение эталонной User Story. ",
+    {
+     "type": "bold",
+     "text": "Срок до 10.12.25"
+    },
+    "\n\n3. Для покер-планирования можно воспользоваться специальными инструментами, наша задача ознакомиться с ними перед использованием:\na. ",
+    {
+     "type": "link",
+     "text": "https://www.planitpoker.com"
+    },
+    "\nb. ",
+    {
+     "type": "link",
+     "text": "https://www.planningpoker.com"
+    },
+    "\n",
+    {
+     "type": "bold",
+     "text": "Срок оценки до 12.12.25"
+    },
+    "\n\n4. Канбан доску оформляем предварительно в ",
+    {
+     "type": "link",
+     "text": "https://ru.yougile.com/"
+    },
+    " (скиньте свою почту для добавления). ",
+    {
+     "type": "bold",
+     "text": "Срок оформления до 14.12.25"
+    },
+    "\n\nДублирую материалы во вложении."
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Практика 2. Работа с Product Backlog в рамках Kanban-метода"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n1. Для каждой категории пользователей продукта выделите хотя бы одну User Story (US) средней сложности (2-3 US). Таблицу сделаю и скину вам ссылку. "
+    },
+    {
+     "type": "bold",
+     "text": "Срок до 10.12.25"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "Категории:"
+    },
+    {
+     "type": "plain",
+     "text": "\n• Пользователи – описывает US Алина (1-3 US)\n• Администратор – описывает US Владимир (1-3 US)\n• Менеджер - описывает US Арсений (1-3 US)\n• Маркетолог - описывает US Данис(1-3 US)\n\n2. Каждому участнику стоит заранее подготовить своё предложение эталонной User Story. "
+    },
+    {
+     "type": "bold",
+     "text": "Срок до 10.12.25"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n3. Для покер-планирования можно воспользоваться специальными инструментами, наша задача ознакомиться с ними перед использованием:\na. "
+    },
+    {
+     "type": "link",
+     "text": "https://www.planitpoker.com"
+    },
+    {
+     "type": "plain",
+     "text": "\nb. "
+    },
+    {
+     "type": "link",
+     "text": "https://www.planningpoker.com"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "bold",
+     "text": "Срок оценки до 12.12.25"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n4. Канбан доску оформляем предварительно в "
+    },
+    {
+     "type": "link",
+     "text": "https://ru.yougile.com/"
+    },
+    {
+     "type": "plain",
+     "text": " (скиньте свою почту для добавления). "
+    },
+    {
+     "type": "bold",
+     "text": "Срок оформления до 14.12.25"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nДублирую материалы во вложении."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Arseniy",
+        "from_id": "user369364149",
+        "date": "2025-12-08T19:01:44"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56511,
+   "type": "message",
+   "date": "2025-12-07T21:42:41",
+   "date_unixtime": "1765132961",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Пример Kanban_desk.pdf",
+   "file_size": 211741,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56512,
+   "type": "message",
+   "date": "2025-12-07T21:42:41",
+   "date_unixtime": "1765132961",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Пример USM.pdf",
+   "file_size": 168756,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56513,
+   "type": "message",
+   "date": "2025-12-07T21:42:41",
+   "date_unixtime": "1765132961",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "Практика 2 Product backlog Kanban.pdf",
+   "file_size": 217594,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56514,
+   "type": "message",
+   "date": "2025-12-07T21:42:53",
+   "date_unixtime": "1765132973",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56510,
+   "text": "Удачной всем работы)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Удачной всем работы)"
+    }
+   ]
+  },
+  {
+   "id": 56515,
+   "type": "message",
+   "date": "2025-12-07T21:43:44",
+   "date_unixtime": "1765133024",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Кейс_Практика_1_v6.pdf",
+   "file_size": 245016,
+   "mime_type": "application/pdf",
+   "text": "Напоминаю наш кейс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Напоминаю наш кейс"
+    }
+   ]
+  },
+  {
+   "id": 56516,
+   "type": "service",
+   "date": "2025-12-07T21:43:51",
+   "date_unixtime": "1765133031",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "pin_message",
+   "message_id": 56510,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56693,
+   "type": "message",
+   "date": "2025-12-10T13:43:24",
+   "date_unixtime": "1765363404",
+   "edited": "2025-12-11T00:13:47",
+   "edited_unixtime": "1765401227",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56510,
+   "text": "Сдвигаем сроки на день-два, что-то я загружен итоговыми сессионными по уши.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сдвигаем сроки на день-два, что-то я загружен итоговыми сессионными по уши."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-12-11T00:13:47"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56899,
+   "type": "message",
+   "date": "2025-12-14T17:20:19",
+   "date_unixtime": "1765722019",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "forwarded_from": "Данила Голубев",
+   "text": "Модуль 1. Практическое задание №1. Формирование кейса\n\nМодуль 1. Практическое задание №2. Product Backlog\n\n\nМы продлили оба домашних задания до 21 декабря 23:59",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Модуль 1. Практическое задание №1. Формирование кейса\n\nМодуль 1. Практическое задание №2. Product Backlog\n\n\nМы продлили оба домашних задания до 21 декабря 23:59"
+    }
+   ]
+  },
+  {
+   "id": 56900,
+   "type": "message",
+   "date": "2025-12-14T17:20:55",
+   "date_unixtime": "1765722055",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Всем привет, я немного выпал из нашего обучения. Надеюсь на следующей неделе всё нагоним.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, я немного выпал из нашего обучения. Надеюсь на следующей неделе всё нагоним."
+    }
+   ]
+  },
+  {
+   "id": 56901,
+   "type": "message",
+   "date": "2025-12-14T17:22:10",
+   "date_unixtime": "1765722130",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Привет! это хорошая новость+\n предлагаю 17 сделать встречу и как-то собрать наш общий артефакт",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет! это хорошая новость+\n предлагаю 17 сделать встречу и как-то собрать наш общий артефакт"
+    }
+   ]
+  },
+  {
+   "id": 56903,
+   "type": "message",
+   "date": "2025-12-14T17:22:51",
+   "date_unixtime": "1765722171",
+   "edited": "2025-12-14T17:29:26",
+   "edited_unixtime": "1765722566",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56901,
+   "text": [
+    {
+     "type": "mention",
+     "text": "@danibr91"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    " Давайте сразу и запланируем встречу на 17-е в 21-00, продолжительность 60мин."
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@danibr91"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": " Давайте сразу и запланируем встречу на 17-е в 21-00, продолжительность 60мин."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-12-14T17:29:26"
+       },
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-14T17:23:30"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56918,
+   "type": "message",
+   "date": "2025-12-14T17:40:20",
+   "date_unixtime": "1765723220",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56899,
+   "text": "Елы-палы, рано порадовались, это не верная инфа, в основном канале нам не верно выложили, что 21-го, на платформе до 17-го. Короче попросил, чтобы всё таки продлили. А то я даже не начинал делать) В общем надеюсь продлял, первое же продлили.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Елы-палы, рано порадовались, это не верная инфа, в основном канале нам не верно выложили, что 21-го, на платформе до 17-го. Короче попросил, чтобы всё таки продлили. А то я даже не начинал делать) В общем надеюсь продлял, первое же продлили."
+    }
+   ]
+  },
+  {
+   "id": 56919,
+   "type": "message",
+   "date": "2025-12-14T17:41:30",
+   "date_unixtime": "1765723290",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "Будем надеяться 🤞",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Будем надеяться 🤞"
+    }
+   ]
+  },
+  {
+   "id": 56920,
+   "type": "message",
+   "date": "2025-12-14T17:44:51",
+   "date_unixtime": "1765723491",
+   "edited": "2025-12-14T17:45:08",
+   "edited_unixtime": "1765723508",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "завтра и послезавтра у меня не получится встретиться, но 17 могу до талого сидеть. Я набросал заготовки, +/- готово",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "завтра и послезавтра у меня не получится встретиться, но 17 могу до талого сидеть. Я набросал заготовки, +/- готово"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-12-14T17:45:08"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56921,
+   "type": "message",
+   "date": "2025-12-14T17:46:07",
+   "date_unixtime": "1765723567",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56920,
+   "text": "Ну будем тоже готовиться до 17, я не думаю что не пойдут навстречу, всё будет ок",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну будем тоже готовиться до 17, я не думаю что не пойдут навстречу, всё будет ок"
+    }
+   ]
+  },
+  {
+   "id": 57048,
+   "type": "message",
+   "date": "2025-12-17T08:36:46",
+   "date_unixtime": "1765949806",
+   "edited": "2025-12-17T08:46:26",
+   "edited_unixtime": "1765950386",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "Всем привет, во сколько сегодня встретимся?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, во сколько сегодня встретимся?"
+    }
+   ]
+  },
+  {
+   "id": 57053,
+   "type": "message",
+   "date": "2025-12-17T08:42:56",
+   "date_unixtime": "1765950176",
+   "edited": "2025-12-17T08:46:06",
+   "edited_unixtime": "1765950366",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Планировали в 21-00.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Планировали в 21-00."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-17T08:46:06"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57098,
+   "type": "message",
+   "date": "2025-12-17T12:45:44",
+   "date_unixtime": "1765964744",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    " Срочно! Скиньте свою почту для доступа к канбан доске."
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": " Срочно! Скиньте свою почту для доступа к канбан доске."
+    }
+   ]
+  },
+  {
+   "id": 57099,
+   "type": "message",
+   "date": "2025-12-17T12:46:23",
+   "date_unixtime": "1765964783",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": [
+    {
+     "type": "email",
+     "text": "o.alinka8@gmail.com"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "email",
+     "text": "o.alinka8@gmail.com"
+    }
+   ]
+  },
+  {
+   "id": 57101,
+   "type": "message",
+   "date": "2025-12-17T12:48:04",
+   "date_unixtime": "1765964884",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57099,
+   "text": "Отправил приглос",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отправил приглос"
+    }
+   ]
+  },
+  {
+   "id": 57102,
+   "type": "message",
+   "date": "2025-12-17T12:50:14",
+   "date_unixtime": "1765965014",
+   "edited": "2025-12-17T13:13:59",
+   "edited_unixtime": "1765966439",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57100,
+   "text": [
+    "Всем привет!\nЯ собрал общую таблицу по Практике №2 (Product Backlog через User Story Mapping) для проекта SubsTracker:\n",
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/18IF0vvI8q5ZPHTqjz2UZ_TVPl5qq3l3CTsSsieeZz0c/edit?usp=sharing"
+    },
+    "\n\nСтруктура файла:\n\n01_USM - 4 User Story (по ролям: Пользователь/Администратор/Менеджер/Маркетолог). Проверьте, пожалуйста, свою историю(сделал по быстрому с ИИ): формулировка “Я как… хочу… чтобы…”, привязка к функции (F1–F7), отметка MVP, приоритет.\n\n02_Tasks — декомпозиция каждой US на задачи (минимум 4 на историю). Проверьте адекватность задач и DoD (критерии готовности).\n\n03_Poker - таблица для Planning Poker: есть эталонная US-Ref = 1 SP, по 4 основным US нужно проставить оценки и зафиксировать итоговые SP. (типа мы проголосовали, может на созвоне проголосуем)\n\n04_Kanban_Export - служебный лист: сюда позже добавим ссылки/скрины YouGile и короткое описание текущей стадии работ для финального PDF.\n\nЕсли видите, что ваша US или задачи требуют правки - смело правьте прямо в таблице!"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет!\nЯ собрал общую таблицу по Практике №2 (Product Backlog через User Story Mapping) для проекта SubsTracker:\n"
+    },
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/18IF0vvI8q5ZPHTqjz2UZ_TVPl5qq3l3CTsSsieeZz0c/edit?usp=sharing"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСтруктура файла:\n\n01_USM - 4 User Story (по ролям: Пользователь/Администратор/Менеджер/Маркетолог). Проверьте, пожалуйста, свою историю(сделал по быстрому с ИИ): формулировка “Я как… хочу… чтобы…”, привязка к функции (F1–F7), отметка MVP, приоритет.\n\n02_Tasks — декомпозиция каждой US на задачи (минимум 4 на историю). Проверьте адекватность задач и DoD (критерии готовности).\n\n03_Poker - таблица для Planning Poker: есть эталонная US-Ref = 1 SP, по 4 основным US нужно проставить оценки и зафиксировать итоговые SP. (типа мы проголосовали, может на созвоне проголосуем)\n\n04_Kanban_Export - служебный лист: сюда позже добавим ссылки/скрины YouGile и короткое описание текущей стадии работ для финального PDF.\n\nЕсли видите, что ваша US или задачи требуют правки - смело правьте прямо в таблице!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-17T13:13:59"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57103,
+   "type": "message",
+   "date": "2025-12-17T12:52:29",
+   "date_unixtime": "1765965149",
+   "edited": "2025-12-17T13:00:19",
+   "edited_unixtime": "1765965619",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    "Ссылка на кан-бан доску. Я сейчас заполню её по черновым данным из таблицы. Если вы будете править таблицу, то правьте текст пунктов заданий в кан-бан доске также(все с ролью менеджера) ",
+    {
+     "type": "link",
+     "text": "https://ru.yougile.com/team/0fe73becf81a/SubsTracker"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ссылка на кан-бан доску. Я сейчас заполню её по черновым данным из таблицы. Если вы будете править таблицу, то правьте текст пунктов заданий в кан-бан доске также(все с ролью менеджера) "
+    },
+    {
+     "type": "link",
+     "text": "https://ru.yougile.com/team/0fe73becf81a/SubsTracker"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 57108,
+   "type": "message",
+   "date": "2025-12-17T12:59:30",
+   "date_unixtime": "1765965570",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Позже как проверите/заполните данные в таблице и кан-бан доске, как созвонимся и типа проголосуем нужно сформировать отчёт. \n\nСтруктура отчёта PDF:\n1. Начало: “SubsTracker - Практика №2” + команда + дата\n2. Контекст кейса (1/2 страницы из Практики №1)\n3. USM-таблица\n4. Декомпозиция-таблица\n5. Итоги Planning Poker-таблица\n6. Скрин/экспорт Kanban-доски + пояснение WIP-лимитов + описание текущей стадии\n7. Таблица вклада участников в %\n\nДанные из Практики №1 + таблица и кан-бан доска из Практики №2\n\nКто сделает? У кого есть время?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Позже как проверите/заполните данные в таблице и кан-бан доске, как созвонимся и типа проголосуем нужно сформировать отчёт. \n\nСтруктура отчёта PDF:\n1. Начало: “SubsTracker - Практика №2” + команда + дата\n2. Контекст кейса (1/2 страницы из Практики №1)\n3. USM-таблица\n4. Декомпозиция-таблица\n5. Итоги Planning Poker-таблица\n6. Скрин/экспорт Kanban-доски + пояснение WIP-лимитов + описание текущей стадии\n7. Таблица вклада участников в %\n\nДанные из Практики №1 + таблица и кан-бан доска из Практики №2\n\nКто сделает? У кого есть время?"
+    }
+   ]
+  },
+  {
+   "id": 57122,
+   "type": "message",
+   "date": "2025-12-17T13:20:19",
+   "date_unixtime": "1765966819",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": [
+    "я отправил запрос на редактирование\n",
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/18IF0vvI8q5ZPHTqjz2UZ_TVPl5qq3l3CTsSsieeZz0c/edit?gid=0#gid=0"
+    },
+    "\n\nдобавь меня, пожалуйста"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я отправил запрос на редактирование\n"
+    },
+    {
+     "type": "link",
+     "text": "https://docs.google.com/spreadsheets/d/18IF0vvI8q5ZPHTqjz2UZ_TVPl5qq3l3CTsSsieeZz0c/edit?gid=0#gid=0"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nдобавь меня, пожалуйста"
+    }
+   ]
+  },
+  {
+   "id": 57123,
+   "type": "message",
+   "date": "2025-12-17T13:33:04",
+   "date_unixtime": "1765967584",
+   "edited": "2025-12-17T13:33:22",
+   "edited_unixtime": "1765967602",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 45023,
+   "width": 495,
+   "height": 622,
+   "text": [
+    {
+     "type": "mention",
+     "text": "@danibr91"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    " Доступ для редактирования у всех открыт. Я подожду пока до 18-00 примерно. если нужно можете и мои данные редактировать. После 18-00 буду переносить задачи в карточки кан-бан доски."
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@danibr91"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": " Доступ для редактирования у всех открыт. Я подожду пока до 18-00 примерно. если нужно можете и мои данные редактировать. После 18-00 буду переносить задачи в карточки кан-бан доски."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-17T13:33:22"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57125,
+   "type": "message",
+   "date": "2025-12-17T14:33:09",
+   "date_unixtime": "1765971189",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 81687,
+   "width": 1193,
+   "height": 884,
+   "text": [
+    "Итак, ещё один момент, для голосования создал комнату в PlanITpoker. Вечером можем проголосовать типа как в нашей таблице и сделать скрин для отчёта. Но нужна вся команда онлайн.\n",
+    {
+     "type": "link",
+     "text": "https://app.planitpoker.com/room/mH6aiKEVBOc7COHGfHBwuguEw3CjsYhW"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Итак, ещё один момент, для голосования создал комнату в PlanITpoker. Вечером можем проголосовать типа как в нашей таблице и сделать скрин для отчёта. Но нужна вся команда онлайн.\n"
+    },
+    {
+     "type": "link",
+     "text": "https://app.planitpoker.com/room/mH6aiKEVBOc7COHGfHBwuguEw3CjsYhW"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 57127,
+   "type": "message",
+   "date": "2025-12-17T14:56:42",
+   "date_unixtime": "1765972602",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "по сути, нам надо только канбан доску заполнить, сделать видимость активности в покер планировании и запилить отчет?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "по сути, нам надо только канбан доску заполнить, сделать видимость активности в покер планировании и запилить отчет?"
+    }
+   ]
+  },
+  {
+   "id": 57129,
+   "type": "message",
+   "date": "2025-12-17T14:59:36",
+   "date_unixtime": "1765972776",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57127,
+   "text": "Да, если есть время можешь заполнить все наши задачи.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да, если есть время можешь заполнить все наши задачи."
+    }
+   ]
+  },
+  {
+   "id": 57130,
+   "type": "message",
+   "date": "2025-12-17T15:00:11",
+   "date_unixtime": "1765972811",
+   "edited": "2025-12-17T15:03:23",
+   "edited_unixtime": "1765973003",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "ок, сейчас накидаю что-то, согласно \"выбранным\" us",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ок, сейчас накидаю что-то, согласно \"выбранным\" us"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-12-17T15:03:23"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57131,
+   "type": "message",
+   "date": "2025-12-17T15:02:12",
+   "date_unixtime": "1765972932",
+   "edited": "2025-12-17T15:02:30",
+   "edited_unixtime": "1765972950",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57130,
+   "text": "Только юзеров в кан-бан ставь в соотнесении с US.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Только юзеров в кан-бан ставь в соотнесении с US."
+    }
+   ]
+  },
+  {
+   "id": 57132,
+   "type": "message",
+   "date": "2025-12-17T15:02:25",
+   "date_unixtime": "1765972945",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "конечно))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "конечно))"
+    }
+   ]
+  },
+  {
+   "id": 57133,
+   "type": "message",
+   "date": "2025-12-17T15:03:17",
+   "date_unixtime": "1765972997",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57132,
+   "text": "И табличку подчистишь без заливок и т.д. и тогда вечером проголосуем, заскриним и можно успеть даже отчёт загрузить))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "И табличку подчистишь без заливок и т.д. и тогда вечером проголосуем, заскриним и можно успеть даже отчёт загрузить))"
+    }
+   ]
+  },
+  {
+   "id": 57143,
+   "type": "message",
+   "date": "2025-12-17T15:38:08",
+   "date_unixtime": "1765975088",
+   "edited": "2025-12-17T15:44:03",
+   "edited_unixtime": "1765975443",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 235049,
+   "width": 1229,
+   "height": 798,
+   "text": "таски накидал, желающие - редактируют сами",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "таски накидал, желающие - редактируют сами"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-12-17T15:44:03"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57227,
+   "type": "message",
+   "date": "2025-12-17T17:10:17",
+   "date_unixtime": "1765980617",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": "если можем, может сдадим сегодня? там других дел будет хватать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "если можем, может сдадим сегодня? там других дел будет хватать"
+    }
+   ]
+  },
+  {
+   "id": 57230,
+   "type": "message",
+   "date": "2025-12-17T17:54:09",
+   "date_unixtime": "1765983249",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57227,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Product Backlog_Практика_2_v2.docx",
+   "file_size": 1688663,
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "text": "Конечно. я уже сформировал отчёт. Осталось скрины и таблицы вставить и готов.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Конечно. я уже сформировал отчёт. Осталось скрины и таблицы вставить и готов."
+    }
+   ]
+  },
+  {
+   "id": 57231,
+   "type": "message",
+   "date": "2025-12-17T17:54:39",
+   "date_unixtime": "1765983279",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://telemost.yandex.ru/j/22882853197229"
+    }
+   ]
+  },
+  {
+   "id": 57232,
+   "type": "message",
+   "date": "2025-12-17T17:55:07",
+   "date_unixtime": "1765983307",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57231,
+   "text": "В 21-00 созвон, быть всем для голосования!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В 21-00 созвон, быть всем для голосования!"
+    }
+   ]
+  },
+  {
+   "id": 57292,
+   "type": "message",
+   "date": "2025-12-17T21:01:20",
+   "date_unixtime": "1765994480",
+   "from": "Dan Ibr",
+   "from_id": "user1384107100",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    " ",
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    "  ждем++"
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "mention",
+     "text": "@rimskiy_papik"
+    },
+    {
+     "type": "plain",
+     "text": "  ждем++"
+    }
+   ]
+  },
+  {
+   "id": 57293,
+   "type": "message",
+   "date": "2025-12-17T22:09:37",
+   "date_unixtime": "1765998577",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": "Отправил на проверку.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отправил на проверку."
+    }
+   ]
+  },
+  {
+   "id": 57294,
+   "type": "message",
+   "date": "2025-12-17T22:09:48",
+   "date_unixtime": "1765998588",
+   "edited": "2025-12-17T22:20:56",
+   "edited_unixtime": "1765999256",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "SubsTracker_Product Backlog_Практика_2_v2.pdf",
+   "file_size": 850996,
+   "mime_type": "application/pdf",
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "video_files/sticker (2).webm",
+      "recent": [
+       {
+        "from": "Dan Ibr",
+        "from_id": "user1384107100",
+        "date": "2025-12-17T22:20:56"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57295,
+   "type": "message",
+   "date": "2025-12-17T22:09:48",
+   "date_unixtime": "1765998588",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "image_2025-12-17_22-09-37.png",
+   "file_size": 59695,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11859,
+   "mime_type": "image/png",
+   "width": 769,
+   "height": 549,
+   "text": "",
+   "text_entities": []
+  }
+ ]
+}

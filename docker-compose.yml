@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  bot:
+    build: .
+    container_name: tg_chat_export_bot
+    restart: unless-stopped
+
+    environment:
+      # === REQUIRED ===
+      - BOT_TOKEN=${BOT_TOKEN}
+
+      # === OPTIONAL (defaults are suitable for hackathon demo) ===
+      - MAX_FILES_PER_BATCH=${MAX_FILES_PER_BATCH}
+      - MIN_EXCEL_THRESHOLD=${MIN_EXCEL_THRESHOLD}
+
+      # === SAFETY LIMITS (bytes) ===
+      - MAX_SINGLE_FILE_BYTES=${MAX_SINGLE_FILE_BYTES}
+      - MAX_TOTAL_BYTES_PER_SESSION=${MAX_TOTAL_BYTES_PER_SESSION}
+
+      # === ZIP HARDENING ===
+      - MAX_ZIP_ENTRIES=${MAX_ZIP_ENTRIES}
+      - MAX_ZIP_UNCOMPRESSED_BYTES=${MAX_ZIP_UNCOMPRESSED_BYTES}
+
+    # ⚠️ No volumes are mounted on purpose
+    # This guarantees that files are not stored on disk

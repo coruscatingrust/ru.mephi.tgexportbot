@@ -1,0 +1,3560 @@
+{
+ "name": "Группа Управление IT-проектами",
+ "type": "private_group",
+ "id": 4813627522,
+ "messages": [
+  {
+   "id": 51568,
+   "type": "service",
+   "date": "2025-10-12T21:06:11",
+   "date_unixtime": "1760292371",
+   "actor": "Владимир Инженер Берёза",
+   "actor_id": "user928189618",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51570,
+   "type": "service",
+   "date": "2025-10-12T21:31:57",
+   "date_unixtime": "1760293917",
+   "actor": "Варья",
+   "actor_id": "user1604992942",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51571,
+   "type": "service",
+   "date": "2025-10-12T22:10:05",
+   "date_unixtime": "1760296205",
+   "actor": "RakhmanovDK",
+   "actor_id": "user723158016",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51572,
+   "type": "service",
+   "date": "2025-10-12T22:52:54",
+   "date_unixtime": "1760298774",
+   "actor": "Дмитрий",
+   "actor_id": "user5231459456",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51574,
+   "type": "service",
+   "date": "2025-10-12T23:53:21",
+   "date_unixtime": "1760302401",
+   "actor": "Vycheslav",
+   "actor_id": "user171672043",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51576,
+   "type": "service",
+   "date": "2025-10-13T00:07:26",
+   "date_unixtime": "1760303246",
+   "actor": "Михаил Соловьев",
+   "actor_id": "user5144759506",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51580,
+   "type": "service",
+   "date": "2025-10-13T08:30:57",
+   "date_unixtime": "1760333457",
+   "actor": "Николай",
+   "actor_id": "user2027165073",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51587,
+   "type": "service",
+   "date": "2025-10-13T13:15:26",
+   "date_unixtime": "1760350526",
+   "actor": "Margarita Glinchikova",
+   "actor_id": "user374184989",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51656,
+   "type": "service",
+   "date": "2025-10-13T19:37:43",
+   "date_unixtime": "1760373463",
+   "actor": "RM",
+   "actor_id": "user709128878",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51657,
+   "type": "service",
+   "date": "2025-10-13T19:37:50",
+   "date_unixtime": "1760373470",
+   "actor": "Your Soul",
+   "actor_id": "user1473640445",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51658,
+   "type": "service",
+   "date": "2025-10-13T19:39:16",
+   "date_unixtime": "1760373556",
+   "actor": "Sardor",
+   "actor_id": "user7875638086",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51659,
+   "type": "service",
+   "date": "2025-10-13T19:42:00",
+   "date_unixtime": "1760373720",
+   "actor": "Даша",
+   "actor_id": "user1015090527",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51660,
+   "type": "service",
+   "date": "2025-10-13T19:42:28",
+   "date_unixtime": "1760373748",
+   "actor": "Никита",
+   "actor_id": "user1163144202",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51661,
+   "type": "service",
+   "date": "2025-10-13T19:43:06",
+   "date_unixtime": "1760373786",
+   "actor": "Vadim Borisov",
+   "actor_id": "user461277290",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51662,
+   "type": "service",
+   "date": "2025-10-13T19:59:07",
+   "date_unixtime": "1760374747",
+   "actor": "Дмитрий",
+   "actor_id": "user6875938119",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51663,
+   "type": "service",
+   "date": "2025-10-13T20:25:10",
+   "date_unixtime": "1760376310",
+   "actor": "Маша",
+   "actor_id": "user884800086",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51664,
+   "type": "service",
+   "date": "2025-10-13T20:25:52",
+   "date_unixtime": "1760376352",
+   "actor": "Anastasia",
+   "actor_id": "user750493140",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51665,
+   "type": "service",
+   "date": "2025-10-13T20:26:00",
+   "date_unixtime": "1760376360",
+   "actor": "Nikolay Morozov",
+   "actor_id": "user511887452",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51666,
+   "type": "service",
+   "date": "2025-10-13T20:26:39",
+   "date_unixtime": "1760376399",
+   "actor": "Валерия Александрова",
+   "actor_id": "user1603550211",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51667,
+   "type": "service",
+   "date": "2025-10-13T20:27:37",
+   "date_unixtime": "1760376457",
+   "actor": "Lida!",
+   "actor_id": "user537647851",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51668,
+   "type": "service",
+   "date": "2025-10-13T20:29:36",
+   "date_unixtime": "1760376576",
+   "actor": "Фёдор",
+   "actor_id": "user315063807",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51669,
+   "type": "service",
+   "date": "2025-10-13T20:30:03",
+   "date_unixtime": "1760376603",
+   "actor": "Варвара Баганова",
+   "actor_id": "user941486477",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51670,
+   "type": "service",
+   "date": "2025-10-13T20:30:27",
+   "date_unixtime": "1760376627",
+   "actor": "Сергей Ларионов",
+   "actor_id": "user328956810",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51671,
+   "type": "service",
+   "date": "2025-10-13T20:41:54",
+   "date_unixtime": "1760377314",
+   "actor": "Alina Abramova",
+   "actor_id": "user328513618",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51672,
+   "type": "service",
+   "date": "2025-10-13T20:42:42",
+   "date_unixtime": "1760377362",
+   "actor": "Алина",
+   "actor_id": "user1137319336",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51673,
+   "type": "service",
+   "date": "2025-10-13T20:44:43",
+   "date_unixtime": "1760377483",
+   "actor": "Кирилл 👻",
+   "actor_id": "user2010214211",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51674,
+   "type": "service",
+   "date": "2025-10-13T20:46:05",
+   "date_unixtime": "1760377565",
+   "actor": "zaiqerty",
+   "actor_id": "user627816549",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51675,
+   "type": "service",
+   "date": "2025-10-13T20:46:08",
+   "date_unixtime": "1760377568",
+   "actor": "Николай Костин",
+   "actor_id": "user481554031",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51676,
+   "type": "service",
+   "date": "2025-10-13T20:49:31",
+   "date_unixtime": "1760377771",
+   "actor": "matthewencore",
+   "actor_id": "user5612071306",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51677,
+   "type": "service",
+   "date": "2025-10-13T20:51:34",
+   "date_unixtime": "1760377894",
+   "actor": "Antonina Zaytseva",
+   "actor_id": "user1318752910",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51678,
+   "type": "service",
+   "date": "2025-10-13T20:55:36",
+   "date_unixtime": "1760378136",
+   "actor": "Александр",
+   "actor_id": "user5736270671",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51679,
+   "type": "service",
+   "date": "2025-10-13T21:10:39",
+   "date_unixtime": "1760379039",
+   "actor": "Liza Stepnova",
+   "actor_id": "user1247479343",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51680,
+   "type": "service",
+   "date": "2025-10-13T21:15:06",
+   "date_unixtime": "1760379306",
+   "actor": "×͜×",
+   "actor_id": "user1657420465",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51681,
+   "type": "service",
+   "date": "2025-10-13T21:19:20",
+   "date_unixtime": "1760379560",
+   "actor": "Egor Rogozhin",
+   "actor_id": "user5698011442",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51682,
+   "type": "service",
+   "date": "2025-10-13T21:24:38",
+   "date_unixtime": "1760379878",
+   "actor": "ch4n",
+   "actor_id": "user1721036891",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51683,
+   "type": "service",
+   "date": "2025-10-13T21:25:12",
+   "date_unixtime": "1760379912",
+   "actor": "Саня",
+   "actor_id": "user1920553080",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51685,
+   "type": "service",
+   "date": "2025-10-13T22:58:40",
+   "date_unixtime": "1760385520",
+   "actor": "Lazzy",
+   "actor_id": "user2121235473",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51686,
+   "type": "service",
+   "date": "2025-10-13T23:13:30",
+   "date_unixtime": "1760386410",
+   "actor": "Nikita",
+   "actor_id": "user202104084",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51689,
+   "type": "service",
+   "date": "2025-10-14T07:25:57",
+   "date_unixtime": "1760415957",
+   "actor": "Александр",
+   "actor_id": "user8208281676",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51691,
+   "type": "service",
+   "date": "2025-10-14T07:47:43",
+   "date_unixtime": "1760417263",
+   "actor": "Bunin Vladimir",
+   "actor_id": "user5339039920",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51692,
+   "type": "service",
+   "date": "2025-10-14T07:56:05",
+   "date_unixtime": "1760417765",
+   "actor": "Max",
+   "actor_id": "user952952991",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51694,
+   "type": "service",
+   "date": "2025-10-14T08:37:10",
+   "date_unixtime": "1760420230",
+   "actor": "Dina Zhaxelekova",
+   "actor_id": "user527576390",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51696,
+   "type": "service",
+   "date": "2025-10-14T08:51:27",
+   "date_unixtime": "1760421087",
+   "actor": "Диляра",
+   "actor_id": "user362762737",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51697,
+   "type": "service",
+   "date": "2025-10-14T08:57:10",
+   "date_unixtime": "1760421430",
+   "actor": "Альбина Нурмаганбетова",
+   "actor_id": "user1697938870",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51702,
+   "type": "service",
+   "date": "2025-10-14T09:25:47",
+   "date_unixtime": "1760423147",
+   "actor": "Алëна Вылегжанина",
+   "actor_id": "user1744656443",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51703,
+   "type": "service",
+   "date": "2025-10-14T09:54:00",
+   "date_unixtime": "1760424840",
+   "actor": "Tursinbaev Mirzabek",
+   "actor_id": "user6247053784",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51704,
+   "type": "service",
+   "date": "2025-10-14T09:56:01",
+   "date_unixtime": "1760424961",
+   "actor": "🪽🍃",
+   "actor_id": "user534580781",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51705,
+   "type": "service",
+   "date": "2025-10-14T11:21:58",
+   "date_unixtime": "1760430118",
+   "actor": "Альбина Нурмаганбетова",
+   "actor_id": "user1697938870",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51710,
+   "type": "service",
+   "date": "2025-10-14T13:06:29",
+   "date_unixtime": "1760436389",
+   "actor": "Kseniya",
+   "actor_id": "user5026438941",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51711,
+   "type": "service",
+   "date": "2025-10-14T14:20:10",
+   "date_unixtime": "1760440810",
+   "actor": "Кирилл",
+   "actor_id": "user1742013610",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51735,
+   "type": "service",
+   "date": "2025-10-14T16:53:53",
+   "date_unixtime": "1760450033",
+   "actor": "Егор К",
+   "actor_id": "user1082290005",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51801,
+   "type": "service",
+   "date": "2025-10-14T20:41:55",
+   "date_unixtime": "1760463715",
+   "actor": "fedya",
+   "actor_id": "user540984996",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51802,
+   "type": "service",
+   "date": "2025-10-14T20:43:41",
+   "date_unixtime": "1760463821",
+   "actor": "Аня Кропанева",
+   "actor_id": "user1270976333",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51803,
+   "type": "service",
+   "date": "2025-10-14T20:44:27",
+   "date_unixtime": "1760463867",
+   "actor": "Андрей",
+   "actor_id": "user1014708585",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51804,
+   "type": "service",
+   "date": "2025-10-14T20:44:57",
+   "date_unixtime": "1760463897",
+   "actor": "Ксения Галушкина",
+   "actor_id": "user745453544",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51805,
+   "type": "service",
+   "date": "2025-10-14T20:47:52",
+   "date_unixtime": "1760464072",
+   "actor": "Аня Постникова",
+   "actor_id": "user1355905177",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51808,
+   "type": "service",
+   "date": "2025-10-14T21:16:56",
+   "date_unixtime": "1760465816",
+   "actor": "Елизавета Вржещ",
+   "actor_id": "user1608348678",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51836,
+   "type": "service",
+   "date": "2025-10-15T22:06:50",
+   "date_unixtime": "1760555210",
+   "actor": "TJ",
+   "actor_id": "user5165311903",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51859,
+   "type": "service",
+   "date": "2025-10-16T13:35:52",
+   "date_unixtime": "1760610952",
+   "actor": "I Nikolay",
+   "actor_id": "user5171537335",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 51876,
+   "type": "service",
+   "date": "2025-10-16T18:06:01",
+   "date_unixtime": "1760627161",
+   "actor": "Данила Хитев",
+   "actor_id": "user745632468",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52129,
+   "type": "service",
+   "date": "2025-10-20T17:59:46",
+   "date_unixtime": "1760972386",
+   "actor": "Артем",
+   "actor_id": "user920461400",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52136,
+   "type": "service",
+   "date": "2025-10-20T20:12:19",
+   "date_unixtime": "1760980339",
+   "actor": "Stepan",
+   "actor_id": "user740087984",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52194,
+   "type": "service",
+   "date": "2025-10-21T13:42:22",
+   "date_unixtime": "1761043342",
+   "actor": "Сергей Перекокин",
+   "actor_id": "user428222131",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52195,
+   "type": "service",
+   "date": "2025-10-21T14:02:05",
+   "date_unixtime": "1761044525",
+   "actor": "Dilara",
+   "actor_id": "user344572882",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52196,
+   "type": "service",
+   "date": "2025-10-21T14:11:00",
+   "date_unixtime": "1761045060",
+   "actor": "Anton S",
+   "actor_id": "user1377975758",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52199,
+   "type": "service",
+   "date": "2025-10-21T14:26:39",
+   "date_unixtime": "1761045999",
+   "actor": "Никита Шевченко",
+   "actor_id": "user1148124493",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52201,
+   "type": "service",
+   "date": "2025-10-21T16:00:04",
+   "date_unixtime": "1761051604",
+   "actor": "Михаил",
+   "actor_id": "user843180767",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52202,
+   "type": "message",
+   "date": "2025-10-21T16:02:25",
+   "date_unixtime": "1761051745",
+   "edited": "2025-10-21T16:02:38",
+   "edited_unixtime": "1761051758",
+   "from": "Варвара Баганова",
+   "from_id": "user941486477",
+   "reply_to_message_id": 52200,
+   "text": "Можно это сообщение закрепить?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Можно это сообщение закрепить?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-10-21T16:02:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52203,
+   "type": "service",
+   "date": "2025-10-21T16:02:36",
+   "date_unixtime": "1761051756",
+   "actor": "Данила Голубев",
+   "actor_id": "user985067079",
+   "action": "pin_message",
+   "message_id": 52200,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52227,
+   "type": "service",
+   "date": "2025-10-22T00:42:04",
+   "date_unixtime": "1761082924",
+   "actor": "Элвир Планич",
+   "actor_id": "user1311692501",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52235,
+   "type": "service",
+   "date": "2025-10-22T16:11:15",
+   "date_unixtime": "1761138675",
+   "actor": "Максим Хомяков",
+   "actor_id": "user756977021",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52457,
+   "type": "message",
+   "date": "2025-10-25T16:55:23",
+   "date_unixtime": "1761400523",
+   "edited": "2025-10-25T16:56:01",
+   "edited_unixtime": "1761400561",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": [
+    "Ссылка на подключение к занятиям по IT-проектам:\n\n",
+    {
+     "type": "link",
+     "text": "https://ivaedu.mephi.ru/#join:tf801b0e2-1097-4605-a724-1dfe1fc4cc79"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ссылка на подключение к занятиям по IT-проектам:\n\n"
+    },
+    {
+     "type": "link",
+     "text": "https://ivaedu.mephi.ru/#join:tf801b0e2-1097-4605-a724-1dfe1fc4cc79"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Диляра",
+        "from_id": "user362762737",
+        "date": "2025-10-25T19:51:50"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Дмитрий",
+        "from_id": "user6875938119",
+        "date": "2025-10-25T22:29:42"
+       },
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-10-25T17:52:45"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52458,
+   "type": "service",
+   "date": "2025-10-25T16:55:27",
+   "date_unixtime": "1761400527",
+   "actor": "Данила Голубев",
+   "actor_id": "user985067079",
+   "action": "pin_message",
+   "message_id": 52457,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52548,
+   "type": "service",
+   "date": "2025-10-27T15:57:05",
+   "date_unixtime": "1761569825",
+   "actor": "Данила Голубев",
+   "actor_id": "user985067079",
+   "action": "pin_message",
+   "message_id": 52200,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52551,
+   "type": "message",
+   "date": "2025-10-27T15:58:54",
+   "date_unixtime": "1761569934",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": [
+    "Всем добрый день! \n\nВ этом сообщении будет основная информация, которая сейчас есть. \n\n✅Тут учёба будет проходить:\n",
+    {
+     "type": "link",
+     "text": "https://edu.digital.mephi.ru/"
+    },
+    "\n(вход через восстановление пароля).\n\n✅Вот по такому расписанию:\nПервое занятие: 29 октября (Среда)\nЗанятия: каждую среду, 16:30 - 19:30 МСК\nЗаписи лекций будут)\n\n✅Про ДЗ:\nФормат курса предполагает выполнение ДЗ в группах по 3-4 человека. Форма для объединения в группы предварительно появится после первой лекции. Кто не сможет объединиться в группы самостоятельно - дораспределим вручную\n\n✅Каналы:\n- ТГ-канал ЦК ",
+    {
+     "type": "link",
+     "text": "https://t.me/it_mephi"
+    },
+    "\n- папка с общей инфой ",
+    {
+     "type": "link",
+     "text": "https://t.me/+b_4M30-twoBiZGQy"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем добрый день! \n\nВ этом сообщении будет основная информация, которая сейчас есть. \n\n✅Тут учёба будет проходить:\n"
+    },
+    {
+     "type": "link",
+     "text": "https://edu.digital.mephi.ru/"
+    },
+    {
+     "type": "plain",
+     "text": "\n(вход через восстановление пароля).\n\n✅Вот по такому расписанию:\nПервое занятие: 29 октября (Среда)\nЗанятия: каждую среду, 16:30 - 19:30 МСК\nЗаписи лекций будут)\n\n✅Про ДЗ:\nФормат курса предполагает выполнение ДЗ в группах по 3-4 человека. Форма для объединения в группы предварительно появится после первой лекции. Кто не сможет объединиться в группы самостоятельно - дораспределим вручную\n\n✅Каналы:\n- ТГ-канал ЦК "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/it_mephi"
+    },
+    {
+     "type": "plain",
+     "text": "\n- папка с общей инфой "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/+b_4M30-twoBiZGQy"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 52552,
+   "type": "service",
+   "date": "2025-10-27T15:59:02",
+   "date_unixtime": "1761569942",
+   "actor": "Данила Голубев",
+   "actor_id": "user985067079",
+   "action": "pin_message",
+   "message_id": 52551,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52553,
+   "type": "message",
+   "date": "2025-10-27T15:59:27",
+   "date_unixtime": "1761569967",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "время занятий с 16:30 до 19:30*",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "время занятий с 16:30 до 19:30*"
+    }
+   ]
+  },
+  {
+   "id": 52556,
+   "type": "service",
+   "date": "2025-10-27T16:19:21",
+   "date_unixtime": "1761571161",
+   "actor": "Михаил",
+   "actor_id": "user843180767",
+   "action": "invite_members",
+   "members": [
+    "Борис"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52557,
+   "type": "message",
+   "date": "2025-10-27T17:17:48",
+   "date_unixtime": "1761574668",
+   "edited": "2025-10-27T17:20:47",
+   "edited_unixtime": "1761574847",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 52551,
+   "text": "Здравствуйте! Такой уточняющий вопрос\nвремя занятия прям железно с 16.30 до 19.30?\nпросто у некоторых пары до 18",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Здравствуйте! Такой уточняющий вопрос\nвремя занятия прям железно с 16.30 до 19.30?\nпросто у некоторых пары до 18"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Дарина",
+        "from_id": "user560612774",
+        "date": "2025-10-27T17:17:53"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52573,
+   "type": "message",
+   "date": "2025-10-27T22:49:33",
+   "date_unixtime": "1761594573",
+   "edited": "2025-10-27T23:04:01",
+   "edited_unixtime": "1761595441",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 52557,
+   "text": "Да, именно так и будет. В любом случае можно посмотреть в записи занятия потом",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да, именно так и будет. В любом случае можно посмотреть в записи занятия потом"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "TJ",
+        "from_id": "user5165311903",
+        "date": "2025-10-28T16:01:34"
+       },
+       {
+        "from": "Anastasia",
+        "from_id": "user750493140",
+        "date": "2025-10-27T23:29:46"
+       },
+       {
+        "from": "Егор К",
+        "from_id": "user1082290005",
+        "date": "2025-10-27T23:05:56"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52574,
+   "type": "service",
+   "date": "2025-10-27T22:53:38",
+   "date_unixtime": "1761594818",
+   "actor": "Катя Черникова",
+   "actor_id": "user1467480956",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52614,
+   "type": "service",
+   "date": "2025-10-28T14:39:02",
+   "date_unixtime": "1761651542",
+   "actor": "Nastya 🐣✨",
+   "actor_id": "user1058215467",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52616,
+   "type": "service",
+   "date": "2025-10-28T16:53:40",
+   "date_unixtime": "1761659620",
+   "actor": "Александр",
+   "actor_id": "user850236740",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52679,
+   "type": "service",
+   "date": "2025-10-29T15:05:05",
+   "date_unixtime": "1761739505",
+   "actor": "Арина",
+   "actor_id": "user1378198686",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52686,
+   "type": "message",
+   "date": "2025-10-29T17:19:22",
+   "date_unixtime": "1761747562",
+   "from": "RakhmanovDK",
+   "from_id": "user723158016",
+   "text": "Всем привет 👋\nПриглашаю к сотрудничеству.\nСтудент магистратуры по направлению \"бизнес-информатика\"",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет 👋\nПриглашаю к сотрудничеству.\nСтудент магистратуры по направлению \"бизнес-информатика\""
+    }
+   ]
+  },
+  {
+   "id": 52687,
+   "type": "message",
+   "date": "2025-10-29T17:20:44",
+   "date_unixtime": "1761747644",
+   "edited": "2025-10-29T17:21:14",
+   "edited_unixtime": "1761747674",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "reply_to_message_id": 52686,
+   "text": "сразу видно что бизнес информатика 😁😁😁",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сразу видно что бизнес информатика 😁😁😁"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "RakhmanovDK",
+        "from_id": "user723158016",
+        "date": "2025-10-29T17:21:50"
+       },
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-10-29T17:21:22"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52689,
+   "type": "message",
+   "date": "2025-10-29T17:21:58",
+   "date_unixtime": "1761747718",
+   "edited": "2025-10-29T17:22:14",
+   "edited_unixtime": "1761747734",
+   "from": "Илья Степанов",
+   "from_id": "user870738993",
+   "text": "Тоже всех приветствую. \nИщу людей для совместного выполнения проекта \nСтудент специалитета Интэл 6-го курса",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Тоже всех приветствую. \nИщу людей для совместного выполнения проекта \nСтудент специалитета Интэл 6-го курса"
+    }
+   ]
+  },
+  {
+   "id": 52690,
+   "type": "message",
+   "date": "2025-10-29T17:23:43",
+   "date_unixtime": "1761747823",
+   "from": "×͜×",
+   "from_id": "user1657420465",
+   "text": "Всем привет, а сколько нас человек в группе должно быть?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, а сколько нас человек в группе должно быть?"
+    }
+   ]
+  },
+  {
+   "id": 52691,
+   "type": "message",
+   "date": "2025-10-29T17:23:50",
+   "date_unixtime": "1761747830",
+   "edited": "2025-10-29T17:24:03",
+   "edited_unixtime": "1761747843",
+   "from": "Варья",
+   "from_id": "user1604992942",
+   "reply_to_message_id": 52690,
+   "text": "3-4",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "3-4"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "×͜×",
+        "from_id": "user1657420465",
+        "date": "2025-10-29T17:24:06"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52692,
+   "type": "message",
+   "date": "2025-10-29T17:24:35",
+   "date_unixtime": "1761747875",
+   "edited": "2025-10-29T17:25:14",
+   "edited_unixtime": "1761747914",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "А как записи будут выкладываться?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А как записи будут выкладываться?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Antonina Zaytseva",
+        "from_id": "user1318752910",
+        "date": "2025-10-29T17:25:15"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52693,
+   "type": "message",
+   "date": "2025-10-29T17:24:57",
+   "date_unixtime": "1761747897",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "То есть куда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "То есть куда"
+    }
+   ]
+  },
+  {
+   "id": 52694,
+   "type": "message",
+   "date": "2025-10-29T17:33:28",
+   "date_unixtime": "1761748408",
+   "edited": "2025-10-29T17:40:02",
+   "edited_unixtime": "1761748802",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 52692,
+   "text": [
+    {
+     "type": "link",
+     "text": "https://edu.digital.mephi.ru/"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://edu.digital.mephi.ru/"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Егор К",
+        "from_id": "user1082290005",
+        "date": "2025-10-29T17:40:04"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52696,
+   "type": "message",
+   "date": "2025-10-29T17:38:04",
+   "date_unixtime": "1761748684",
+   "edited": "2025-10-29T17:38:35",
+   "edited_unixtime": "1761748715",
+   "from": "Илья Степанов",
+   "from_id": "user870738993",
+   "text": "У нас есть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У нас есть"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌",
+      "recent": [
+       {
+        "from": "RakhmanovDK",
+        "from_id": "user723158016",
+        "date": "2025-10-29T17:38:37"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52700,
+   "type": "message",
+   "date": "2025-10-29T17:52:28",
+   "date_unixtime": "1761749548",
+   "from": "Алина",
+   "from_id": "user1137319336",
+   "text": "магистратура «разработка ПО», готова присоединиться к команде",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "магистратура «разработка ПО», готова присоединиться к команде"
+    }
+   ]
+  },
+  {
+   "id": 52701,
+   "type": "message",
+   "date": "2025-10-29T17:53:32",
+   "date_unixtime": "1761749612",
+   "edited": "2025-10-29T17:56:37",
+   "edited_unixtime": "1761749797",
+   "from": "Olga",
+   "from_id": "user156361655",
+   "text": "Друзья, добавьте меня к себе пожалуйста в команду, магистратура ИБ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Друзья, добавьте меня к себе пожалуйста в команду, магистратура ИБ"
+    }
+   ]
+  },
+  {
+   "id": 52702,
+   "type": "message",
+   "date": "2025-10-29T17:56:14",
+   "date_unixtime": "1761749774",
+   "edited": "2025-10-29T17:56:36",
+   "edited_unixtime": "1761749796",
+   "from": "Екатерина",
+   "from_id": "user455077755",
+   "reply_to_message_id": 52700,
+   "text": "Объединимся? ) Магистратура машинное обучение.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Объединимся? ) Магистратура машинное обучение."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1137319336",
+        "date": "2025-10-29T17:56:39"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52703,
+   "type": "message",
+   "date": "2025-10-29T18:00:59",
+   "date_unixtime": "1761750059",
+   "from": "Варвара Баганова",
+   "from_id": "user941486477",
+   "reply_to_message_id": 52701,
+   "text": "я ещё не была на занятии, но уже понимаю, что мне нужна команда\nя тоже с ИБ, буду рада составить компанию)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я ещё не была на занятии, но уже понимаю, что мне нужна команда\nя тоже с ИБ, буду рада составить компанию)"
+    }
+   ]
+  },
+  {
+   "id": 52704,
+   "type": "message",
+   "date": "2025-10-29T18:01:23",
+   "date_unixtime": "1761750083",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 52700,
+   "text": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    " Написал тебе в нашем чате."
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@Congress_woman"
+    },
+    {
+     "type": "plain",
+     "text": " Написал тебе в нашем чате."
+    }
+   ]
+  },
+  {
+   "id": 52705,
+   "type": "message",
+   "date": "2025-10-29T18:01:49",
+   "date_unixtime": "1761750109",
+   "edited": "2025-10-29T18:01:57",
+   "edited_unixtime": "1761750117",
+   "from": "Olga",
+   "from_id": "user156361655",
+   "reply_to_message_id": 52703,
+   "text": "Итого нас двое, Варвара и я, друзья, кто с нами? нужен 1-2 человека!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Итого нас двое, Варвара и я, друзья, кто с нами? нужен 1-2 человека!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Варвара Баганова",
+        "from_id": "user941486477",
+        "date": "2025-10-29T18:02:00"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52706,
+   "type": "message",
+   "date": "2025-10-29T18:02:27",
+   "date_unixtime": "1761750147",
+   "edited": "2025-10-29T18:02:33",
+   "edited_unixtime": "1761750153",
+   "from": "Olga",
+   "from_id": "user156361655",
+   "reply_to_message_id": 52705,
+   "text": "Вов давай запишу тебя и дело с концом",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вов давай запишу тебя и дело с концом"
+    }
+   ]
+  },
+  {
+   "id": 52707,
+   "type": "message",
+   "date": "2025-10-29T18:02:35",
+   "date_unixtime": "1761750155",
+   "from": "RakhmanovDK",
+   "from_id": "user723158016",
+   "reply_to_message_id": 52705,
+   "text": "Готов присоединиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Готов присоединиться"
+    }
+   ]
+  },
+  {
+   "id": 52708,
+   "type": "message",
+   "date": "2025-10-29T18:02:44",
+   "date_unixtime": "1761750164",
+   "edited": "2025-10-29T18:09:52",
+   "edited_unixtime": "1761750592",
+   "from": "Olga",
+   "from_id": "user156361655",
+   "reply_to_message_id": 52707,
+   "text": "Отлично. итого нас 3е",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отлично. итого нас 3е"
+    }
+   ]
+  },
+  {
+   "id": 52711,
+   "type": "service",
+   "date": "2025-10-29T18:08:34",
+   "date_unixtime": "1761750514",
+   "actor": "Yarik Ryabykh",
+   "actor_id": "user955682422",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52719,
+   "type": "message",
+   "date": "2025-10-29T19:20:55",
+   "date_unixtime": "1761754855",
+   "from": "Bunin Vladimir",
+   "from_id": "user5339039920",
+   "text": "Всем привет, кто ищет в команду с ИБ-магистратура готов присоединиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, кто ищет в команду с ИБ-магистратура готов присоединиться"
+    }
+   ]
+  },
+  {
+   "id": 52740,
+   "type": "message",
+   "date": "2025-10-29T19:53:40",
+   "date_unixtime": "1761756820",
+   "from": "Варья",
+   "from_id": "user1604992942",
+   "text": "Всем доброго вечера)\nИщем 1-2 человек в команду, 2 курс бакалавра, есть реальная задача",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем доброго вечера)\nИщем 1-2 человек в команду, 2 курс бакалавра, есть реальная задача"
+    }
+   ]
+  },
+  {
+   "id": 52742,
+   "type": "message",
+   "date": "2025-10-29T19:54:22",
+   "date_unixtime": "1761756862",
+   "from": "🪽🍃",
+   "from_id": "user534580781",
+   "reply_to_message_id": 52740,
+   "text": "Привет, тоже 2 курс бакалавра, готов присоединиться к вам",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет, тоже 2 курс бакалавра, готов присоединиться к вам"
+    }
+   ]
+  },
+  {
+   "id": 52744,
+   "type": "message",
+   "date": "2025-10-29T19:55:46",
+   "date_unixtime": "1761756946",
+   "from": "Варья",
+   "from_id": "user1604992942",
+   "reply_to_message_id": 52740,
+   "text": "Если не сложно, лучше пишите в лс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если не сложно, лучше пишите в лс"
+    }
+   ]
+  },
+  {
+   "id": 52749,
+   "type": "message",
+   "date": "2025-10-29T20:34:49",
+   "date_unixtime": "1761759289",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "text": "подскажите а что за поиски такие и где об этом информацию можно прочитать или увидеть/услышать? а то я к сожалению на этой неделе пропустил(",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "подскажите а что за поиски такие и где об этом информацию можно прочитать или увидеть/услышать? а то я к сожалению на этой неделе пропустил("
+    }
+   ]
+  },
+  {
+   "id": 52750,
+   "type": "message",
+   "date": "2025-10-29T20:43:05",
+   "date_unixtime": "1761759785",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 52551,
+   "text": "Вот же сообщение",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вот же сообщение"
+    }
+   ]
+  },
+  {
+   "id": 52751,
+   "type": "message",
+   "date": "2025-10-29T20:43:13",
+   "date_unixtime": "1761759793",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 52749,
+   "text": ".",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "."
+    }
+   ]
+  },
+  {
+   "id": 52752,
+   "type": "message",
+   "date": "2025-10-29T20:48:03",
+   "date_unixtime": "1761760083",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "text": "а форму обязательно заполнять или так найтись можно?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а форму обязательно заполнять или так найтись можно?)"
+    }
+   ]
+  },
+  {
+   "id": 52753,
+   "type": "message",
+   "date": "2025-10-29T20:48:13",
+   "date_unixtime": "1761760093",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "reply_to_message_id": 52750,
+   "text": "тупанул, спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "тупанул, спасибо"
+    }
+   ]
+  },
+  {
+   "id": 52754,
+   "type": "message",
+   "date": "2025-10-29T20:49:08",
+   "date_unixtime": "1761760148",
+   "edited": "2025-10-29T20:49:24",
+   "edited_unixtime": "1761760164",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Есть какая то форма?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Есть какая то форма?"
+    }
+   ]
+  },
+  {
+   "id": 52755,
+   "type": "message",
+   "date": "2025-10-29T20:49:28",
+   "date_unixtime": "1761760168",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "reply_to_message_id": 52754,
+   "text": "в сообщении том же)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "в сообщении том же)"
+    }
+   ]
+  },
+  {
+   "id": 52756,
+   "type": "message",
+   "date": "2025-10-29T20:50:03",
+   "date_unixtime": "1761760203",
+   "edited": "2025-10-29T20:50:59",
+   "edited_unixtime": "1761760259",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Вот она внимательность)))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вот она внимательность)))"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Max Ismailov",
+        "from_id": "user333178416",
+        "date": "2025-10-29T20:51:03"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52757,
+   "type": "message",
+   "date": "2025-10-29T20:50:13",
+   "date_unixtime": "1761760213",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Ну формы пока нет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну формы пока нет"
+    }
+   ]
+  },
+  {
+   "id": 52758,
+   "type": "message",
+   "date": "2025-10-29T20:50:21",
+   "date_unixtime": "1761760221",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Так что чилл",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Так что чилл"
+    }
+   ]
+  },
+  {
+   "id": 52759,
+   "type": "message",
+   "date": "2025-10-29T20:51:20",
+   "date_unixtime": "1761760280",
+   "edited": "2025-10-29T20:54:09",
+   "edited_unixtime": "1761760449",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "forwarded_from": "Павел Федоров",
+   "forwarded_from_id": "user1378381578",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 39355,
+   "width": 1280,
+   "height": 447,
+   "text": "Там до 5 написано",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Там до 5 написано"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-10-29T20:54:12"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 52760,
+   "type": "message",
+   "date": "2025-10-29T20:51:20",
+   "date_unixtime": "1761760280",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "forwarded_from": "В776УС",
+   "text": [
+    "Ку)))\n\nНе, в ",
+    {
+     "type": "link",
+     "text": "edu.digital.mephi.ru"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ку)))\n\nНе, в "
+    },
+    {
+     "type": "link",
+     "text": "edu.digital.mephi.ru"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 52761,
+   "type": "message",
+   "date": "2025-10-29T20:51:26",
+   "date_unixtime": "1761760286",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "text": "вот из другой конфы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "вот из другой конфы"
+    }
+   ]
+  },
+  {
+   "id": 52762,
+   "type": "message",
+   "date": "2025-10-29T20:53:59",
+   "date_unixtime": "1761760439",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "text": "а, это после того как нашел и сформировал команду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а, это после того как нашел и сформировал команду"
+    }
+   ]
+  },
+  {
+   "id": 52763,
+   "type": "message",
+   "date": "2025-10-29T20:54:08",
+   "date_unixtime": "1761760448",
+   "edited": "2025-10-29T21:16:16",
+   "edited_unixtime": "1761761776",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "text": "сорян если запутал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сорян если запутал"
+    }
+   ]
+  },
+  {
+   "id": 52764,
+   "type": "message",
+   "date": "2025-10-29T20:54:17",
+   "date_unixtime": "1761760457",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 52759,
+   "text": "Да 3-4 норм",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да 3-4 норм"
+    }
+   ]
+  },
+  {
+   "id": 52765,
+   "type": "message",
+   "date": "2025-10-29T20:54:30",
+   "date_unixtime": "1761760470",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Меньше народу больше ответственности)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Меньше народу больше ответственности)"
+    }
+   ]
+  },
+  {
+   "id": 52766,
+   "type": "message",
+   "date": "2025-10-29T20:54:56",
+   "date_unixtime": "1761760496",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Наверное)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Наверное)"
+    }
+   ]
+  },
+  {
+   "id": 52785,
+   "type": "message",
+   "date": "2025-10-30T10:44:56",
+   "date_unixtime": "1761810296",
+   "from": "TJ",
+   "from_id": "user5165311903",
+   "text": "Всем привет) нам в команду нужен 1 человек, если кто-то остался без команды",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет) нам в команду нужен 1 человек, если кто-то остался без команды"
+    }
+   ]
+  },
+  {
+   "id": 52786,
+   "type": "message",
+   "date": "2025-10-30T10:45:32",
+   "date_unixtime": "1761810332",
+   "from": "TJ",
+   "from_id": "user5165311903",
+   "text": "Пишите в лс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Пишите в лс"
+    }
+   ]
+  },
+  {
+   "id": 52787,
+   "type": "message",
+   "date": "2025-10-30T11:09:11",
+   "date_unixtime": "1761811751",
+   "from": "TJ",
+   "from_id": "user5165311903",
+   "text": "Нашли)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нашли)"
+    }
+   ]
+  },
+  {
+   "id": 52798,
+   "type": "message",
+   "date": "2025-10-30T11:47:39",
+   "date_unixtime": "1761814059",
+   "from": "Даниил",
+   "from_id": "user272607152",
+   "text": "ищу команду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ищу команду"
+    }
+   ]
+  },
+  {
+   "id": 52833,
+   "type": "service",
+   "date": "2025-10-30T16:31:01",
+   "date_unixtime": "1761831061",
+   "actor": "Alina Abramova",
+   "actor_id": "user328513618",
+   "action": "invite_members",
+   "members": [
+    "Alina Zhuk"
+   ],
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52834,
+   "type": "message",
+   "date": "2025-10-30T16:32:58",
+   "date_unixtime": "1761831178",
+   "from": "Alina Zhuk",
+   "from_id": "user653060657",
+   "text": "Ищу команду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ищу команду"
+    }
+   ]
+  },
+  {
+   "id": 52835,
+   "type": "message",
+   "date": "2025-10-30T17:27:39",
+   "date_unixtime": "1761834459",
+   "from": "Данила Хитев",
+   "from_id": "user745632468",
+   "text": "Ищу команду, дизайнер+аналитик",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ищу команду, дизайнер+аналитик"
+    }
+   ]
+  },
+  {
+   "id": 52853,
+   "type": "message",
+   "date": "2025-10-30T19:09:33",
+   "date_unixtime": "1761840573",
+   "from": "Timur",
+   "from_id": "user215728220",
+   "text": "Всем привет! Готов вступить в команду, если у кого-то осталось свободное место (лучше в лс писать), которая очень чувствует, что пройдет этот курс до конца \nСам из мифи (мск)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет! Готов вступить в команду, если у кого-то осталось свободное место (лучше в лс писать), которая очень чувствует, что пройдет этот курс до конца \nСам из мифи (мск)"
+    }
+   ]
+  },
+  {
+   "id": 52859,
+   "type": "service",
+   "date": "2025-10-30T20:04:00",
+   "date_unixtime": "1761843840",
+   "actor": "Дмитрий Фахразиев",
+   "actor_id": "user827458520",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52875,
+   "type": "service",
+   "date": "2025-10-30T23:19:27",
+   "date_unixtime": "1761855567",
+   "actor": "Иван Чемезов",
+   "actor_id": "user7771903998",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 52916,
+   "type": "message",
+   "date": "2025-10-31T09:56:46",
+   "date_unixtime": "1761893806",
+   "from": "Дмитрий",
+   "from_id": "user6875938119",
+   "text": "Добрый день. Ищу команду, МИФИ, Магистратура, бизнес-информатика. Пишите в личку - отвечу.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый день. Ищу команду, МИФИ, Магистратура, бизнес-информатика. Пишите в личку - отвечу."
+    }
+   ]
+  },
+  {
+   "id": 52920,
+   "type": "message",
+   "date": "2025-10-31T10:37:56",
+   "date_unixtime": "1761896276",
+   "from": "Фарух Солиев",
+   "from_id": "user791440642",
+   "text": "Добрый день! \nИщу команду, МИФИ, мага, Разработка ПО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый день! \nИщу команду, МИФИ, мага, Разработка ПО"
+    }
+   ]
+  },
+  {
+   "id": 52923,
+   "type": "message",
+   "date": "2025-10-31T11:21:26",
+   "date_unixtime": "1761898886",
+   "from": "fedya",
+   "from_id": "user540984996",
+   "text": "Ищу команду, мск, 4 курс бак",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ищу команду, мск, 4 курс бак"
+    }
+   ]
+  },
+  {
+   "id": 52950,
+   "type": "message",
+   "date": "2025-10-31T15:17:03",
+   "date_unixtime": "1761913023",
+   "from": "Lazzy",
+   "from_id": "user2121235473",
+   "reply_to_message_id": 52923,
+   "text": "Федя, чур я с тобой😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Федя, чур я с тобой😂"
+    }
+   ]
+  },
+  {
+   "id": 52996,
+   "type": "message",
+   "date": "2025-11-01T11:30:34",
+   "date_unixtime": "1761985834",
+   "from": "Anastasia",
+   "from_id": "user750493140",
+   "text": "всем привет)\nтоже ищу команду\nмагистратура мифи, машинное обучение",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "всем привет)\nтоже ищу команду\nмагистратура мифи, машинное обучение"
+    }
+   ]
+  },
+  {
+   "id": 53148,
+   "type": "message",
+   "date": "2025-11-05T17:44:12",
+   "date_unixtime": "1762353852",
+   "from": "Анастасия Мордашева",
+   "from_id": "user744606583",
+   "text": "Привет) Ищу команду, магистратура, науки о данных и ИИ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет) Ищу команду, магистратура, науки о данных и ИИ"
+    }
+   ]
+  },
+  {
+   "id": 53190,
+   "type": "message",
+   "date": "2025-11-06T04:31:57",
+   "date_unixtime": "1762392717",
+   "from": "Иван Чемезов",
+   "from_id": "user7771903998",
+   "text": "Доброго времени! Ищу команду, МИФИ, бакалавр, ЭЭ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Доброго времени! Ищу команду, МИФИ, бакалавр, ЭЭ"
+    }
+   ]
+  },
+  {
+   "id": 53206,
+   "type": "service",
+   "date": "2025-11-06T09:42:56",
+   "date_unixtime": "1762411376",
+   "actor": "Tim Grishin",
+   "actor_id": "user343249248",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53207,
+   "type": "message",
+   "date": "2025-11-06T10:00:43",
+   "date_unixtime": "1762412443",
+   "from": "Артём Алешин",
+   "from_id": "user592703628",
+   "text": "Всем привет! Ищу команду, магистратура, ЛаПлаз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет! Ищу команду, магистратура, ЛаПлаз"
+    }
+   ]
+  },
+  {
+   "id": 53335,
+   "type": "message",
+   "date": "2025-11-08T13:28:54",
+   "date_unixtime": "1762597734",
+   "from": "Ilya Zakharenko",
+   "from_id": "user6100513762",
+   "text": "Всем привет, ищу команду. Магистратура прикладная математика и информатика (ИИ)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, ищу команду. Магистратура прикладная математика и информатика (ИИ)"
+    }
+   ]
+  },
+  {
+   "id": 53378,
+   "type": "message",
+   "date": "2025-11-08T16:04:21",
+   "date_unixtime": "1762607061",
+   "from": "Your Soul",
+   "from_id": "user1473640445",
+   "text": "Здравствуйте! Тоже ищу команду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Здравствуйте! Тоже ищу команду"
+    }
+   ]
+  },
+  {
+   "id": 53449,
+   "type": "message",
+   "date": "2025-11-09T16:06:14",
+   "date_unixtime": "1762693574",
+   "from": "Igor Pylaev",
+   "from_id": "user405028460",
+   "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО"
+    }
+   ]
+  },
+  {
+   "id": 53476,
+   "type": "service",
+   "date": "2025-11-09T19:21:14",
+   "date_unixtime": "1762705274",
+   "actor": "Anna",
+   "actor_id": "user450860736",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 53665,
+   "type": "message",
+   "date": "2025-11-11T22:14:16",
+   "date_unixtime": "1762888456",
+   "from": "Anton S",
+   "from_id": "user1377975758",
+   "text": "Всем привет. Возможно поздновато, но ищу команду) Сам учусь на магистратуре машинного обучения в мифи. Работаю data scientist в геймдеве. В аналитике уже почти 6 лет. Так что если кого-то заинтересовал, буду рад присоединиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет. Возможно поздновато, но ищу команду) Сам учусь на магистратуре машинного обучения в мифи. Работаю data scientist в геймдеве. В аналитике уже почти 6 лет. Так что если кого-то заинтересовал, буду рад присоединиться"
+    }
+   ]
+  },
+  {
+   "id": 53789,
+   "type": "message",
+   "date": "2025-11-12T17:55:40",
+   "date_unixtime": "1762959340",
+   "from": "Александр",
+   "from_id": "user850236740",
+   "text": "Добрый вечер всем, тоже ищу команду, у кого-то есть свободное место?\nМагистратура ИИ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый вечер всем, тоже ищу команду, у кого-то есть свободное место?\nМагистратура ИИ"
+    }
+   ]
+  },
+  {
+   "id": 54701,
+   "type": "message",
+   "date": "2025-11-19T21:54:18",
+   "date_unixtime": "1763578458",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "poll": {
+    "question": "Иногда буду устраивать опрос по тому, как у вас дела на курсе. Нужно для статистики. \n\nВ общем, как сейчас, все ок?",
+    "closed": false,
+    "total_voters": 52,
+    "answers": [
+     {
+      "text": "Смотрю лекции и выполняем групповое задание",
+      "voters": 38,
+      "chosen": true
+     },
+     {
+      "text": "Смотрю лекции, но пока не добавили в группу",
+      "voters": 5,
+      "chosen": false
+     },
+     {
+      "text": "Все совсем не очень",
+      "voters": 9,
+      "chosen": false
+     }
+    ]
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 54706,
+   "type": "message",
+   "date": "2025-11-19T22:02:54",
+   "date_unixtime": "1763578974",
+   "edited": "2025-11-19T22:03:09",
+   "edited_unixtime": "1763578989",
+   "from": "Сергей Перекокин",
+   "from_id": "user428222131",
+   "text": "Данила, мы с тобой!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Данила, мы с тобой!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Дарина",
+        "from_id": "user560612774",
+        "date": "2025-11-19T22:03:13"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 54707,
+   "type": "message",
+   "date": "2025-11-19T22:03:04",
+   "date_unixtime": "1763578984",
+   "from": "Сергей Перекокин",
+   "from_id": "user428222131",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webm",
+   "file_size": 211199,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11862,
+   "media_type": "sticker",
+   "sticker_emoji": "🤝",
+   "mime_type": "video/webm",
+   "duration_seconds": 2,
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 54710,
+   "type": "message",
+   "date": "2025-11-19T22:03:55",
+   "date_unixtime": "1763579035",
+   "edited": "2025-11-19T22:04:28",
+   "edited_unixtime": "1763579068",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 54706,
+   "text": "Я с вами!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я с вами!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Сергей Перекокин",
+        "from_id": "user428222131",
+        "date": "2025-11-19T22:04:31"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55008,
+   "type": "message",
+   "date": "2025-11-22T18:36:25",
+   "date_unixtime": "1763825785",
+   "from": "Lazzy",
+   "from_id": "user2121235473",
+   "text": "Добрый вечер всем, подскажите пожалуйста насчёт дедлайна по первому дз, 30 ноября дедлайн только для тех, кто ещё не успел распределиться по командам или вообще для всех?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый вечер всем, подскажите пожалуйста насчёт дедлайна по первому дз, 30 ноября дедлайн только для тех, кто ещё не успел распределиться по командам или вообще для всех?"
+    }
+   ]
+  },
+  {
+   "id": 55009,
+   "type": "message",
+   "date": "2025-11-22T20:45:06",
+   "date_unixtime": "1763833506",
+   "from": "Иван Чемезов",
+   "from_id": "user7771903998",
+   "text": "Всем привет, ищу команду. Могу заниматься только по выходным. Если есть команда с такими же возможностями, буду рад присоединиться.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, ищу команду. Могу заниматься только по выходным. Если есть команда с такими же возможностями, буду рад присоединиться."
+    }
+   ]
+  },
+  {
+   "id": 55010,
+   "type": "message",
+   "date": "2025-11-22T20:56:20",
+   "date_unixtime": "1763834180",
+   "from": "Николай Костин",
+   "from_id": "user481554031",
+   "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО"
+    }
+   ]
+  },
+  {
+   "id": 55011,
+   "type": "message",
+   "date": "2025-11-22T21:01:28",
+   "date_unixtime": "1763834488",
+   "edited": "2025-11-22T21:21:03",
+   "edited_unixtime": "1763835663",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 55008,
+   "text": "30 ноября - для тех, кто самостоятельно распределился по командам\nПоскольку дораспрелеление затянулось, то для команд, которые будут сформированы, будет продлен срок сдачи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "30 ноября - для тех, кто самостоятельно распределился по командам\nПоскольку дораспрелеление затянулось, то для команд, которые будут сформированы, будет продлен срок сдачи"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Lazzy",
+        "from_id": "user2121235473",
+        "date": "2025-11-22T21:21:07"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55012,
+   "type": "message",
+   "date": "2025-11-22T21:21:12",
+   "date_unixtime": "1763835672",
+   "from": "Lazzy",
+   "from_id": "user2121235473",
+   "reply_to_message_id": 55011,
+   "text": "Благодарю)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Благодарю)"
+    }
+   ]
+  },
+  {
+   "id": 55410,
+   "type": "message",
+   "date": "2025-11-27T09:09:24",
+   "date_unixtime": "1764223764",
+   "edited": "2025-11-27T20:13:19",
+   "edited_unixtime": "1764263599",
+   "from": "Фарух Солиев",
+   "from_id": "user791440642",
+   "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет!\nИщу команду! \nМагистратура МИФИ, разработка ПО"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "matthewencore",
+        "from_id": "user5612071306",
+        "date": "2025-11-27T20:13:20"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 55468,
+   "type": "message",
+   "date": "2025-11-27T20:13:02",
+   "date_unixtime": "1764263582",
+   "from": "matthewencore",
+   "from_id": "user5612071306",
+   "text": "привет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "привет"
+    }
+   ]
+  },
+  {
+   "id": 55469,
+   "type": "message",
+   "date": "2025-11-27T20:13:08",
+   "date_unixtime": "1764263588",
+   "from": "matthewencore",
+   "from_id": "user5612071306",
+   "text": "давай в команду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "давай в команду"
+    }
+   ]
+  },
+  {
+   "id": 55764,
+   "type": "message",
+   "date": "2025-12-01T17:46:41",
+   "date_unixtime": "1764600401",
+   "from": "Igor Pylaev",
+   "from_id": "user405028460",
+   "text": "Всем привет! \nТ.к. распределение по группам уже произошло и надо начинать задания делать, предлагаю найти своих. \nУ меня группа_146 \nЗаходите в ЛС, если в ней же",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет! \nТ.к. распределение по группам уже произошло и надо начинать задания делать, предлагаю найти своих. \nУ меня группа_146 \nЗаходите в ЛС, если в ней же"
+    }
+   ]
+  },
+  {
+   "id": 56015,
+   "type": "message",
+   "date": "2025-12-02T15:03:27",
+   "date_unixtime": "1764677007",
+   "edited": "2025-12-02T17:01:01",
+   "edited_unixtime": "1764684061",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "Модуль 1. Практическое задание №1. Формирование кейса\n\nМодуль 1. Практическое задание №2. Product Backlog\n\n\nМы продлили оба домашних задания до 21 декабря 23:59",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Модуль 1. Практическое задание №1. Формирование кейса\n\nМодуль 1. Практическое задание №2. Product Backlog\n\n\nМы продлили оба домашних задания до 21 декабря 23:59"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-12-14T17:21:14"
+       },
+       {
+        "from": "Nastya 🐣✨",
+        "from_id": "user1058215467",
+        "date": "2025-12-02T23:37:15"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56132,
+   "type": "message",
+   "date": "2025-12-02T18:58:15",
+   "date_unixtime": "1764691095",
+   "from": "Max Ismailov",
+   "from_id": "user333178416",
+   "reply_to_message_id": 56015,
+   "text": "а когда примерно ожидать оценивания выполненных заданий?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а когда примерно ожидать оценивания выполненных заданий?"
+    }
+   ]
+  },
+  {
+   "id": 56248,
+   "type": "message",
+   "date": "2025-12-02T23:48:13",
+   "date_unixtime": "1764708493",
+   "edited": "2025-12-02T23:49:36",
+   "edited_unixtime": "1764708576",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56132,
+   "text": "Уже проверяют в порядке очереди",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уже проверяют в порядке очереди"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Max Ismailov",
+        "from_id": "user333178416",
+        "date": "2025-12-02T23:49:39"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56701,
+   "type": "message",
+   "date": "2025-12-10T16:40:31",
+   "date_unixtime": "1765374031",
+   "from": "Sardor",
+   "from_id": "user7875638086",
+   "text": "Добрый ночи группе-148 в етот группе куратор кто? Можно пожалуйста добавить в группу мне",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Добрый ночи группе-148 в етот группе куратор кто? Можно пожалуйста добавить в группу мне"
+    }
+   ]
+  },
+  {
+   "id": 56902,
+   "type": "message",
+   "date": "2025-12-14T17:22:10",
+   "date_unixtime": "1765722130",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56015,
+   "text": "А в ЛК второе задание стоит до 17-го",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А в ЛК второе задание стоит до 17-го"
+    }
+   ]
+  },
+  {
+   "id": 56904,
+   "type": "message",
+   "date": "2025-12-14T17:23:18",
+   "date_unixtime": "1765722198",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56902,
+   "text": "продлили*",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "продлили*"
+    }
+   ]
+  },
+  {
+   "id": 56905,
+   "type": "message",
+   "date": "2025-12-14T17:28:39",
+   "date_unixtime": "1765722519",
+   "edited": "2025-12-14T17:30:54",
+   "edited_unixtime": "1765722654",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 56904,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 79658,
+   "width": 676,
+   "height": 1280,
+   "text": "Продлили?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продлили?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-12-14T17:30:57"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56906,
+   "type": "message",
+   "date": "2025-12-14T17:29:06",
+   "date_unixtime": "1765722546",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56905,
+   "text": "ошибся, наоборот, давайте узнаю сейчас как раз даты",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ошибся, наоборот, давайте узнаю сейчас как раз даты"
+    }
+   ]
+  },
+  {
+   "id": 56907,
+   "type": "message",
+   "date": "2025-12-14T17:29:50",
+   "date_unixtime": "1765722590",
+   "edited": "2025-12-14T17:29:56",
+   "edited_unixtime": "1765722596",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "Дедлайн 2 дз до 17 декабря 23:59 💥",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дедлайн 2 дз до 17 декабря 23:59 💥"
+    }
+   ]
+  },
+  {
+   "id": 56908,
+   "type": "service",
+   "date": "2025-12-14T17:30:41",
+   "date_unixtime": "1765722641",
+   "actor": "Данила Голубев",
+   "actor_id": "user985067079",
+   "action": "pin_message",
+   "message_id": 56907,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 56909,
+   "type": "message",
+   "date": "2025-12-14T17:32:45",
+   "date_unixtime": "1765722765",
+   "edited": "2025-12-14T17:32:54",
+   "edited_unixtime": "1765722774",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56907,
+   "text": "Ну как так, только порадовались, мы с командой не успеваем((",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну как так, только порадовались, мы с командой не успеваем(("
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-12-14T17:32:59"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56910,
+   "type": "message",
+   "date": "2025-12-14T17:34:12",
+   "date_unixtime": "1765722852",
+   "edited": "2025-12-14T17:34:51",
+   "edited_unixtime": "1765722891",
+   "from": "Vadim Borisov",
+   "from_id": "user461277290",
+   "reply_to_message_id": 56015,
+   "text": "Тут была дезинформация, получается",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Тут была дезинформация, получается"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😱",
+      "recent": [
+       {
+        "from": "Anna",
+        "from_id": "user450860736",
+        "date": "2025-12-14T17:34:54"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56911,
+   "type": "message",
+   "date": "2025-12-14T17:34:19",
+   "date_unixtime": "1765722859",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56910,
+   "text": "да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да"
+    }
+   ]
+  },
+  {
+   "id": 56912,
+   "type": "message",
+   "date": "2025-12-14T17:36:07",
+   "date_unixtime": "1765722967",
+   "edited": "2025-12-14T17:37:31",
+   "edited_unixtime": "1765723051",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "text": [
+    {
+     "type": "mention",
+     "text": "@Wewsecto"
+    },
+    " А может всё таки пересмотреть 2-е задание до 21-го? А то сейчас и основное обучение подпирает также."
+   ],
+   "text_entities": [
+    {
+     "type": "mention",
+     "text": "@Wewsecto"
+    },
+    {
+     "type": "plain",
+     "text": " А может всё таки пересмотреть 2-е задание до 21-го? А то сейчас и основное обучение подпирает также."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Егор К",
+        "from_id": "user1082290005",
+        "date": "2025-12-14T17:41:59"
+       },
+       {
+        "from": "Дарина",
+        "from_id": "user560612774",
+        "date": "2025-12-14T17:37:32"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56913,
+   "type": "message",
+   "date": "2025-12-14T17:36:50",
+   "date_unixtime": "1765723010",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56912,
+   "text": "давайте я узнаю, продлят ли второе дз по времени",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "давайте я узнаю, продлят ли второе дз по времени"
+    }
+   ]
+  },
+  {
+   "id": 56914,
+   "type": "message",
+   "date": "2025-12-14T17:37:05",
+   "date_unixtime": "1765723025",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "сообщу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сообщу"
+    }
+   ]
+  },
+  {
+   "id": 56915,
+   "type": "message",
+   "date": "2025-12-14T17:37:09",
+   "date_unixtime": "1765723029",
+   "edited": "2025-12-14T17:37:14",
+   "edited_unixtime": "1765723034",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 56913,
+   "text": "Узнайте так чтобы продлили плиз)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Узнайте так чтобы продлили плиз)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝",
+      "recent": [
+       {
+        "from": "Данила Голубев",
+        "from_id": "user985067079",
+        "date": "2025-12-14T17:37:17"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 56916,
+   "type": "message",
+   "date": "2025-12-14T17:37:20",
+   "date_unixtime": "1765723040",
+   "edited": "2025-12-14T17:37:28",
+   "edited_unixtime": "1765723048",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 56915,
+   "text": "сделаю все, что возможно)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сделаю все, что возможно)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "TJ",
+        "from_id": "user5165311903",
+        "date": "2025-12-14T22:45:04"
+       },
+       {
+        "from": "×͜×",
+        "from_id": "user1657420465",
+        "date": "2025-12-14T19:27:52"
+       },
+       {
+        "from": "Арина",
+        "from_id": "user1378198686",
+        "date": "2025-12-14T18:31:52"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57022,
+   "type": "message",
+   "date": "2025-12-15T22:49:18",
+   "date_unixtime": "1765828158",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "Мне доложили, что, возможно, будет продление дедлайна, но лучше настраиваться на то, что его не будет. Продление зависит от количества людей, которые не успевают сдать дз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мне доложили, что, возможно, будет продление дедлайна, но лучше настраиваться на то, что его не будет. Продление зависит от количества людей, которые не успевают сдать дз"
+    }
+   ]
+  },
+  {
+   "id": 57023,
+   "type": "message",
+   "date": "2025-12-15T22:50:28",
+   "date_unixtime": "1765828228",
+   "edited": "2025-12-15T22:59:57",
+   "edited_unixtime": "1765828797",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Опрос в тг для статистики?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Опрос в тг для статистики?)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Глеб",
+        "from_id": "user919136983",
+        "date": "2025-12-15T23:09:22"
+       },
+       {
+        "from": "Anna",
+        "from_id": "user450860736",
+        "date": "2025-12-15T23:00:00"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57024,
+   "type": "message",
+   "date": "2025-12-15T22:50:59",
+   "date_unixtime": "1765828259",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57022,
+   "text": "Плохо, моя команда точно не успеет...",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Плохо, моя команда точно не успеет..."
+    }
+   ]
+  },
+  {
+   "id": 57025,
+   "type": "message",
+   "date": "2025-12-15T23:10:01",
+   "date_unixtime": "1765829401",
+   "edited": "2025-12-15T23:16:42",
+   "edited_unixtime": "1765829802",
+   "from": "Глеб",
+   "from_id": "user919136983",
+   "text": "Просто у всех учащихся как раз 16 неделя, зачёты, допуски всякие",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Просто у всех учащихся как раз 16 неделя, зачёты, допуски всякие"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💯",
+      "recent": [
+       {
+        "from": "Владимир Инженер Берёза",
+        "from_id": "user928189618",
+        "date": "2025-12-15T23:16:45"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57026,
+   "type": "message",
+   "date": "2025-12-15T23:10:42",
+   "date_unixtime": "1765829442",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "poll": {
+    "question": "Моя команда успевает сдать дз-2",
+    "closed": false,
+    "total_voters": 27,
+    "answers": [
+     {
+      "text": "Да",
+      "voters": 6,
+      "chosen": false
+     },
+     {
+      "text": "Нет",
+      "voters": 21,
+      "chosen": true
+     }
+    ]
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 57027,
+   "type": "message",
+   "date": "2025-12-15T23:11:04",
+   "date_unixtime": "1765829464",
+   "from": "Lazzy",
+   "from_id": "user2121235473",
+   "text": "Да, слегка несвоевременно 😅",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да, слегка несвоевременно 😅"
+    }
+   ]
+  },
+  {
+   "id": 57028,
+   "type": "message",
+   "date": "2025-12-15T23:11:08",
+   "date_unixtime": "1765829468",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "Будет хорошо если проголосует только капитан каждой команды",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Будет хорошо если проголосует только капитан каждой команды"
+    }
+   ]
+  },
+  {
+   "id": 57029,
+   "type": "message",
+   "date": "2025-12-15T23:11:24",
+   "date_unixtime": "1765829484",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "text": "ну либо 1 любой человек",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну либо 1 любой человек"
+    }
+   ]
+  },
+  {
+   "id": 57030,
+   "type": "message",
+   "date": "2025-12-15T23:12:45",
+   "date_unixtime": "1765829565",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "text": "Я потом завтра устрою опрос днем, но от меня ничего тут не зависит. Статистику передам",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я потом завтра устрою опрос днем, но от меня ничего тут не зависит. Статистику передам"
+    }
+   ]
+  },
+  {
+   "id": 57031,
+   "type": "message",
+   "date": "2025-12-16T11:07:38",
+   "date_unixtime": "1765872458",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "poll": {
+    "question": "Как дела на курсе?",
+    "closed": false,
+    "total_voters": 52,
+    "answers": [
+     {
+      "text": "Сдал первое и второе дз",
+      "voters": 9,
+      "chosen": false
+     },
+     {
+      "text": "Не успеваю сдать второе дз",
+      "voters": 29,
+      "chosen": true
+     },
+     {
+      "text": "Не сделал первое и второе дз",
+      "voters": 3,
+      "chosen": false
+     },
+     {
+      "text": "Тык",
+      "voters": 11,
+      "chosen": false
+     }
+    ]
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 57145,
+   "type": "message",
+   "date": "2025-12-17T15:54:49",
+   "date_unixtime": "1765976089",
+   "edited": "2025-12-17T15:55:24",
+   "edited_unixtime": "1765976124",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 57031,
+   "text": "Здравмтвуйте! Нет ли каких то известий?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Здравмтвуйте! Нет ли каких то известий?)"
+    }
+   ]
+  },
+  {
+   "id": 57161,
+   "type": "message",
+   "date": "2025-12-17T16:25:28",
+   "date_unixtime": "1765977928",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 57145,
+   "text": "Ничего пока не скажу🫠",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ничего пока не скажу🫠"
+    }
+   ]
+  },
+  {
+   "id": 57164,
+   "type": "message",
+   "date": "2025-12-17T16:30:07",
+   "date_unixtime": "1765978207",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "pococado-бомба.mp4",
+   "file_size": 111956,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 6,
+   "width": 186,
+   "height": 180,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 57166,
+   "type": "message",
+   "date": "2025-12-17T16:32:33",
+   "date_unixtime": "1765978353",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 57161,
+   "text": "17 декабря в 23:61: кто не сдал - отчислен",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "17 декабря в 23:61: кто не сдал - отчислен"
+    }
+   ]
+  },
+  {
+   "id": 57168,
+   "type": "message",
+   "date": "2025-12-17T16:32:46",
+   "date_unixtime": "1765978366",
+   "edited": "2025-12-17T17:11:54",
+   "edited_unixtime": "1765980714",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "reply_to_message_id": 57166,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webm",
+   "file_size": 88487,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11056,
+   "media_type": "sticker",
+   "sticker_emoji": "😏",
+   "mime_type": "video/webm",
+   "duration_seconds": 3,
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "video_files/sticker.webm",
+      "recent": [
+       {
+        "from": "Anastasia",
+        "from_id": "user750493140",
+        "date": "2025-12-17T17:11:57"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57169,
+   "type": "message",
+   "date": "2025-12-17T16:32:58",
+   "date_unixtime": "1765978378",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 57167,
+   "text": "Ураа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ураа"
+    }
+   ]
+  },
+  {
+   "id": 57171,
+   "type": "message",
+   "date": "2025-12-17T16:33:28",
+   "date_unixtime": "1765978408",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 78894,
+   "width": 559,
+   "height": 1021,
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "😬",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "😬",
+     "document_id": "video_files/sticker (1).webm"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 57173,
+   "type": "message",
+   "date": "2025-12-17T16:34:41",
+   "date_unixtime": "1765978481",
+   "edited": "2025-12-17T16:34:49",
+   "edited_unixtime": "1765978489",
+   "from": "Егор К",
+   "from_id": "user1082290005",
+   "reply_to_message_id": 57171,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "baby-kid.mp4",
+   "file_size": 81495,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 1,
+   "width": 320,
+   "height": 298,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Anna",
+        "from_id": "user450860736",
+        "date": "2025-12-17T16:42:28"
+       },
+       {
+        "from": "Anastasia",
+        "from_id": "user750493140",
+        "date": "2025-12-17T16:37:09"
+       },
+       {
+        "from": "Дарина",
+        "from_id": "user560612774",
+        "date": "2025-12-17T16:34:52"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 57174,
+   "type": "message",
+   "date": "2025-12-17T16:35:41",
+   "date_unixtime": "1765978541",
+   "from": "Владимир Инженер Берёза",
+   "from_id": "user928189618",
+   "reply_to_message_id": 57171,
+   "text": "А мы с перепугу уже почти доделали ДЗ))",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А мы с перепугу уже почти доделали ДЗ))"
+    }
+   ]
+  },
+  {
+   "id": 57229,
+   "type": "message",
+   "date": "2025-12-17T17:46:18",
+   "date_unixtime": "1765982778",
+   "from": "Данила Голубев",
+   "from_id": "user985067079",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webm",
+   "file_size": 202169,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7788,
+   "media_type": "sticker",
+   "sticker_emoji": "🤩",
+   "mime_type": "video/webm",
+   "duration_seconds": 3,
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  }
+ ]
+}
